@@ -88,5 +88,11 @@ cp .env.example .env          # then paste your own API key into .env
 .venv/bin/python eval.py
 ```
 
-Needs Python 3.10+. Deploy: push to GitHub, then on Render choose
-**New → Blueprint**, pick the repo, and enter the API key when asked.
+Needs Python 3.10+.
+
+**Deploy on Vercel:** import the GitHub repo at vercel.com/new and add the
+environment variables `LLM_PROVIDER=gemini` and `GEMINI_API_KEY` in Vercel's
+settings. `api/index.py` hands the FastAPI app to Vercel and `vercel.json`
+sends every path to it (60-second limit, since one AI answer takes 30–60 s).
+
+**Or on Render / any Docker host:** the `Dockerfile` and `render.yaml` work as-is.
