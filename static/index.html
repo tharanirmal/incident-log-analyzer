@@ -5,53 +5,142 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Incident log analyzer</title>
 <style>
-  :root { --bg:#f6f7f9; --card:#fff; --ink:#1d2330; --muted:#667085; --line:#e4e7ec;
-          --info:#2e6fdb; --warning:#c77700; --critical:#c62828; --ok:#1f7a4d; }
+  :root {
+    --bg: #f7f5fb; --card: #ffffff; --ink: #2d2a3e; --muted: #7a7690; --line: #ece8f4;
+    --lavender: #e9e3fb; --lavender-ink: #5b4b9a;
+    --mint: #dff5ea; --mint-ink: #2f7a55;
+    --peach: #ffeadb; --peach-ink: #a85a1f;
+    --rose: #fde4e6; --rose-ink: #b23a48; --rose-line: #f5b8bf;
+    --sky: #e1eefc; --sky-ink: #3466a8;
+    --butter: #fff6d6; --butter-ink: #8a6d12;
+    --shadow: 0 1px 2px rgba(60, 40, 120, .05), 0 4px 14px rgba(60, 40, 120, .06);
+  }
   * { box-sizing: border-box; }
-  body { margin:0; font:15px/1.5 system-ui, -apple-system, Segoe UI, sans-serif; background:var(--bg); color:var(--ink); }
-  main { max-width: 980px; margin: 0 auto; padding: 24px 16px 64px; }
-  h1 { font-size: 22px; margin: 0 0 4px; }
-  h2 { font-size: 17px; margin: 0 0 12px; }
+  body { margin: 0; font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; color: var(--ink);
+         background: linear-gradient(180deg, #f1ecfb 0%, var(--bg) 280px); }
+  main { max-width: 1000px; margin: 0 auto; padding: 32px 18px 72px; }
+  header h1 { font-size: 26px; margin: 0; letter-spacing: -.01em; }
+  header p { color: var(--muted); margin: 6px 0 0; }
+  h2 { font-size: 17px; margin: 0 0 14px; display: flex; align-items: center; gap: 8px; }
+  h2 .icon { width: 28px; height: 28px; border-radius: 8px; display: inline-grid; place-items: center; font-size: 15px; }
   .muted { color: var(--muted); }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:18px; margin-top:16px; }
-  textarea { width:100%; min-height:180px; font:13px/1.4 ui-monospace, Menlo, monospace; padding:10px;
-             border:1px solid var(--line); border-radius:8px; resize:vertical; }
-  .row { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-top:12px; }
-  button { background:var(--ink); color:#fff; border:0; border-radius:8px; padding:10px 18px; font-size:15px; cursor:pointer; }
-  button:disabled { opacity:.5; cursor:wait; }
-  .badge { display:inline-block; border-radius:999px; padding:2px 10px; font-size:12px; font-weight:600; }
-  .b-info { background:#e8f0fd; color:var(--info); } .b-warning { background:#fff3e0; color:var(--warning); }
-  .b-critical { background:#fdecea; color:var(--critical); } .b-ok { background:#e6f4ec; color:var(--ok); }
-  .b-high { background:#fdecea; color:var(--critical); } .b-medium { background:#fff3e0; color:var(--warning); }
-  .b-low { background:#eef0f3; color:var(--muted); }
-  .stats { display:flex; gap:24px; flex-wrap:wrap; }
-  .stat b { display:block; font-size:22px; }
-  details.event { border-left:4px solid var(--line); padding:6px 12px; margin:8px 0; background:#fafbfc; border-radius:0 6px 6px 0; }
-  details.event.info { border-color:var(--info); } details.event.warning { border-color:var(--warning); }
-  details.event.critical { border-color:var(--critical); }
-  details.event summary { cursor:pointer; }
-  .time { font-family: ui-monospace, Menlo, monospace; font-weight:600; margin-right:8px; }
-  .hyp { border:1px solid var(--line); border-radius:8px; padding:12px; margin:10px 0; }
-  .hyp .cause { font-weight:600; }
-  code, pre { font:12px/1.4 ui-monospace, Menlo, monospace; }
-  pre { white-space:pre-wrap; word-break:break-word; background:#f2f4f7; padding:8px; border-radius:6px; margin:6px 0; }
-  table { width:100%; border-collapse:collapse; font-size:13px; }
-  th, td { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
-  .alert { border-left:4px solid var(--warning); background:#fff8eb; padding:10px 12px; border-radius:0 6px 6px 0; }
-  .error { border-left-color: var(--critical); background:#fdecea; }
-  .hidden { display:none; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px; margin-top: 18px; box-shadow: var(--shadow); }
+
+  /* input */
+  textarea { width: 100%; min-height: 170px; font: 13px/1.45 ui-monospace, Menlo, monospace; padding: 12px;
+             border: 1px solid var(--line); border-radius: 12px; background: #fbfaff; resize: vertical; color: var(--ink); }
+  textarea:focus { outline: 2px solid var(--lavender); border-color: #cfc4f2; }
+  .row { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; margin-top: 14px; }
+  .file-label { background: var(--sky); color: var(--sky-ink); padding: 8px 14px; border-radius: 10px; cursor: pointer; font-weight: 600; font-size: 14px; }
+  .file-label input { display: none; }
+  #file-name { font-size: 13px; }
+  button { background: linear-gradient(135deg, #8b7ae0, #6f5fcf); color: #fff; border: 0; border-radius: 12px;
+           padding: 11px 22px; font-size: 15px; font-weight: 600; cursor: pointer; box-shadow: 0 4px 12px rgba(111, 95, 207, .3);
+           transition: transform .15s, box-shadow .15s; }
+  button:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(111, 95, 207, .38); }
+  button:disabled { opacity: .55; cursor: wait; transform: none; }
+  .spinner { width: 16px; height: 16px; border: 2px solid var(--lavender); border-top-color: var(--lavender-ink);
+             border-radius: 50%; display: inline-block; animation: spin .8s linear infinite; vertical-align: -3px; margin-right: 6px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+
+  /* badges */
+  .badge { display: inline-block; border-radius: 999px; padding: 2px 10px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+  .b-info { background: var(--sky); color: var(--sky-ink); }
+  .b-warning { background: var(--peach); color: var(--peach-ink); }
+  .b-critical { background: var(--rose); color: var(--rose-ink); }
+  .b-high { background: var(--rose); color: var(--rose-ink); }
+  .b-medium { background: var(--peach); color: var(--peach-ink); }
+  .b-low { background: var(--lavender); color: var(--lavender-ink); }
+
+  /* stats */
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+  .stat { border-radius: 12px; padding: 12px 14px; }
+  .stat b { display: block; font-size: 22px; }
+  .stat span { font-size: 13px; }
+  .stat:nth-child(1) { background: var(--sky); color: var(--sky-ink); }
+  .stat:nth-child(2) { background: var(--lavender); color: var(--lavender-ink); }
+  .stat:nth-child(3) { background: var(--butter); color: var(--butter-ink); }
+  .stat:nth-child(4) { background: var(--mint); color: var(--mint-ink); }
+
+  /* the important box */
+  .alert-box { background: var(--rose); border: 2px solid var(--rose-line); border-radius: 16px; padding: 22px; margin-top: 18px; box-shadow: var(--shadow); }
+  .alert-box h2 { color: var(--rose-ink); }
+  .alert-box .headline { font-size: 18px; font-weight: 700; line-height: 1.45; margin: 0 0 14px; }
+  .key-error { background: #fff; border: 1px solid var(--rose-line); border-radius: 12px; padding: 12px 14px; }
+  .key-error .label { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; color: var(--rose-ink); }
+  .key-error .what { font-weight: 700; margin: 4px 0; }
+  .meta { font-size: 13px; color: var(--muted); margin-top: 10px; }
+
+  /* timeline */
+  .timeline { position: relative; padding-left: 22px; }
+  .timeline::before { content: ""; position: absolute; left: 7px; top: 6px; bottom: 6px; width: 2px; background: var(--line); }
+  details.event { position: relative; background: #fbfaff; border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 10px 0; }
+  details.event::before { content: ""; position: absolute; left: -21px; top: 15px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #fff; }
+  details.event.info::before { background: #8fb5ea; } details.event.warning::before { background: #f2b27c; }
+  details.event.critical::before { background: #e98591; }
+  details.event.critical { background: #fff7f8; }
+  details.event summary { cursor: pointer; list-style: none; display: flex; gap: 10px; align-items: baseline; flex-wrap: wrap; }
+  details.event summary::-webkit-details-marker { display: none; }
+  .time { font-family: ui-monospace, Menlo, monospace; font-weight: 700; color: var(--lavender-ink); }
+
+  /* causes table */
+  table { width: 100%; border-collapse: separate; border-spacing: 0; font-size: 14px; }
+  .causes th { background: var(--lavender); color: var(--lavender-ink); font-size: 12px; text-transform: uppercase; letter-spacing: .05em; }
+  th, td { text-align: left; padding: 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th:first-child { border-top-left-radius: 10px; } th:last-child { border-top-right-radius: 10px; }
+  .causes tr:hover td { background: #faf8ff; }
+  .rank { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: var(--lavender); color: var(--lavender-ink); }
+  tr.top .rank { background: var(--rose); color: var(--rose-ink); }
+  .cause-title { font-weight: 700; }
+  .bar { height: 6px; border-radius: 3px; background: var(--line); margin-top: 6px; overflow: hidden; width: 90px; }
+  .bar i { display: block; height: 100%; border-radius: 3px; }
+  .chip { display: inline-block; background: var(--sky); color: var(--sky-ink); border-radius: 6px; padding: 0 6px; font: 12px ui-monospace, Menlo, monospace; margin: 2px 2px 0 0; }
+  details.evidence summary { cursor: pointer; font-size: 13px; color: var(--lavender-ink); margin-top: 6px; }
+
+  /* next steps */
+  .steps { display: flex; align-items: stretch; overflow-x: auto; padding: 8px 2px 10px; }
+  .step { flex: 1 1 0; min-width: 118px; background: var(--mint); color: #24553d; border-radius: 14px; padding: 14px;
+          box-shadow: var(--shadow); transition: transform .2s ease, box-shadow .2s ease; cursor: default; }
+  .step.c1 { background: var(--sky); color: #284f80; }
+  .step.c2 { background: var(--lavender); color: #4a3d80; }
+  .step.c3 { background: var(--peach); color: #7c4419; }
+  .step:hover { transform: translateY(-6px) scale(1.03); box-shadow: 0 10px 24px rgba(60, 40, 120, .16); }
+  .step .num { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; opacity: .75; }
+  .step p { margin: 6px 0 0; font-weight: 600; font-size: 14px; }
+  .arrow { display: grid; place-items: center; padding: 0 6px; color: #b3a9d6; font-size: 24px; transition: transform .2s; }
+  .step:hover + .arrow { transform: translateX(4px); color: var(--lavender-ink); }
+
+  /* error log */
+  .log-help { background: var(--butter); color: var(--butter-ink); border-radius: 10px; padding: 10px 14px; font-size: 13px; margin: 12px 0; }
+  .log-row { border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; margin: 10px 0; display: grid;
+             grid-template-columns: 110px 1fr; gap: 6px 14px; }
+  .log-row.error { border-left: 5px solid #e98591; } .log-row.warn { border-left: 5px solid #f2b27c; }
+  .log-row.info { border-left: 5px solid #8fb5ea; }
+  .log-row .k { font-size: 12px; color: var(--muted); }
+  .log-row .count { font-size: 20px; font-weight: 700; }
+  .log-row .what { font-weight: 600; }
+  pre { white-space: pre-wrap; word-break: break-word; background: #f6f4fb; padding: 8px 10px; border-radius: 8px; margin: 6px 0 0; font: 12px/1.45 ui-monospace, Menlo, monospace; }
+  details.box > summary { cursor: pointer; font-weight: 700; }
+
+  .notice { border-radius: 12px; padding: 14px 16px; background: var(--peach); color: var(--peach-ink); font-weight: 600; }
+  .notice.error { background: var(--rose); color: var(--rose-ink); }
+  .hidden { display: none !important; }
+  @media (max-width: 700px) { .steps { flex-direction: column; } .arrow { transform: rotate(90deg); padding: 4px 0; }
+    .log-row { grid-template-columns: 1fr; } .causes .why { display: none; } }
 </style>
 </head>
 <body>
 <main>
-  <h1>Incident log analyzer</h1>
-  <div class="muted">Paste or upload logs. The server shrinks them to a short summary, hides secrets, and asks an AI for a timeline, likely causes and next steps. Nothing is stored.</div>
+  <header>
+    <h1>🩺 Incident log analyzer</h1>
+    <p>Paste or upload logs. The server shrinks them to a short summary, hides secrets, and asks an AI for a timeline, likely causes and next steps. Nothing is stored.</p>
+  </header>
 
   <div class="card">
     <textarea id="logs" placeholder="Paste application, nginx, database or system logs here..."></textarea>
     <div class="row">
-      <label>Or upload a log file: <input type="file" id="file" accept=".log,.txt,text/plain"></label>
-      <span class="muted">Max 5 MB</span>
+      <label class="file-label">📄 Upload a log file<input type="file" id="file" accept=".log,.txt,text/plain"></label>
+      <span id="file-name" class="muted">Max 5 MB</span>
     </div>
     <div class="row">
       <button id="go">Analyze incident</button>
@@ -62,36 +151,41 @@
   <div id="message" class="card hidden"></div>
 
   <div id="results" class="hidden">
-    <div class="card">
-      <h2>What the server sent to the AI</h2>
-      <div class="stats" id="stats"></div>
-    </div>
-
-    <div class="card" id="ai-card">
-      <h2>Summary</h2>
-      <div id="summary"></div>
-    </div>
-
-    <div class="card" id="timeline-card">
-      <h2>Incident timeline <span class="muted" style="font-weight:400;font-size:13px">(click an entry for its evidence)</span></h2>
-      <div id="timeline"></div>
+    <div class="alert-box" id="ai-card">
+      <h2><span class="icon" style="background:#fff">🚨</span> What happened</h2>
+      <p class="headline" id="summary"></p>
+      <div id="key-error"></div>
+      <div class="meta" id="ai-meta"></div>
     </div>
 
     <div class="card" id="causes-card">
-      <h2>Likely root causes</h2>
-      <div id="causes"></div>
+      <h2><span class="icon" style="background:var(--lavender)">🔍</span> Likely root causes</h2>
+      <table class="causes">
+        <thead><tr><th>#</th><th>Cause</th><th>Confidence</th><th class="why">Why the AI thinks so</th></tr></thead>
+        <tbody id="causes"></tbody>
+      </table>
     </div>
 
     <div class="card" id="steps-card">
-      <h2>Suggested next steps</h2>
-      <ol id="steps"></ol>
+      <h2><span class="icon" style="background:var(--mint)">🧭</span> Suggested next steps</h2>
+      <div class="steps" id="steps"></div>
+    </div>
+
+    <div class="card" id="timeline-card">
+      <h2><span class="icon" style="background:var(--sky)">🕒</span> Incident timeline <span class="muted" style="font-weight:400;font-size:13px">click an entry to see its log lines</span></h2>
+      <div class="timeline" id="timeline"></div>
     </div>
 
     <div class="card">
-      <details id="patterns-box">
-        <summary><b>Error patterns found by the code</b> <span class="muted">(the evidence the AI saw)</span></summary>
-        <table><thead><tr><th>ID</th><th>Level</th><th>Count</th><th>First / last seen</th><th>Pattern</th></tr></thead>
-          <tbody id="patterns"></tbody></table>
+      <h2><span class="icon" style="background:var(--butter)">📊</span> How much the logs were shrunk</h2>
+      <div class="stats" id="stats"></div>
+    </div>
+
+    <div class="card">
+      <details class="box" id="patterns-box">
+        <summary>📋 Error log, grouped <span class="muted" style="font-weight:400">(what the AI was shown)</span></summary>
+        <div class="log-help">Repeated lines are grouped into one row. Words in angle brackets such as &lt;NUM&gt;, &lt;ID&gt; or &lt;IP&gt; stand for values that change from line to line, or that were hidden for privacy.</div>
+        <div id="patterns"></div>
       </details>
     </div>
   </div>

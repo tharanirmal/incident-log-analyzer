@@ -10,93 +10,123 @@ function el(tag, attrs, ...children) {
     if (k === "class") node.className = v; else node.setAttribute(k, v);
   }
   for (const c of children) {
-    if (c === null || c === undefined) continue;
+    if (c === null || c === undefined || c === false) continue;
     node.append(c instanceof Node ? c : document.createTextNode(String(c)));
   }
   return node;
 }
 
 const badge = (text, kind) => el("span", { class: "badge b-" + kind }, text);
-
-function show(id, visible) { $(id).classList.toggle("hidden", !visible); }
+const show = (id, visible) => $(id).classList.toggle("hidden", !visible);
+const LEVEL_WORD = { CRITICAL: "Critical", ERROR: "Error", WARN: "Warning", INFO: "Info", DEBUG: "Debug" };
+const levelKind = (level) => (level === "WARN" ? "warning" : level === "INFO" || level === "DEBUG" ? "info" : "critical");
+const timesText = (n) => (n === 1 ? "once" : n.toLocaleString() + " times");
 
 function message(text, isError) {
-  const box = $("message");
-  box.replaceChildren(el("div", { class: "alert" + (isError ? " error" : "") }, text));
+  $("message").replaceChildren(el("div", { class: "notice" + (isError ? " error" : "") }, text));
   show("message", true);
 }
 
 function renderStats(stats) {
+  const small = stats.reduction_pct > 0;
   const items = [
-    [stats.lines.toLocaleString(), "log lines"],
-    [stats.patterns_found + " → " + stats.patterns_kept, "patterns found → sent"],
-    ["~" + stats.raw_tokens_est.toLocaleString() + " → ~" + stats.summary_tokens_est.toLocaleString(), "tokens (estimate)"],
-    [stats.reduction_pct > 0 ? stats.reduction_pct + "%" : "–", stats.reduction_pct > 0 ? "smaller" : "already small"],
-    [Object.values(stats.secrets_hidden || {}).reduce((a, b) => a + b, 0), "secrets hidden"],
+    [stats.lines.toLocaleString(), "log lines read"],
+    [stats.patterns_found + " → " + stats.patterns_kept, "problem types found → sent to AI"],
+    ["~" + stats.raw_tokens_est.toLocaleString() + " → ~" + stats.summary_tokens_est.toLocaleString(), "AI tokens (estimate)"],
+    [small ? stats.reduction_pct + "%" : "–", small ? "less text sent to the AI" : "log was already small"],
   ];
-  $("stats").replaceChildren(...items.map(([v, label]) =>
-    el("div", { class: "stat" }, el("b", {}, v), el("span", { class: "muted" }, label))));
+  $("stats").replaceChildren(...items.map(([v, label]) => el("div", { class: "stat" }, el("b", {}, v), el("span", {}, label))));
 }
 
-function patternEvidence(ids, byId) {
-  const box = el("div");
-  for (const id of ids) {
-    const p = byId[id];
-    if (!p) continue;
-    box.append(el("div", {},
-      el("code", {}, id), " ", badge(p.level, p.level === "WARN" ? "warning" : p.level === "INFO" ? "info" : "critical"),
-      " ×" + p.count + " ", el("span", { class: "muted" }, p.first_seen + " → " + p.last_seen)));
-    box.append(el("pre", {}, p.example));
-  }
-  return box;
+// One grouped log pattern, written so a person can read it.
+function logRow(p) {
+  const kind = p.level === "WARN" ? "warn" : p.level === "INFO" || p.level === "DEBUG" ? "info" : "error";
+  const when = p.first_seen === p.last_seen ? "at " + p.first_seen : "from " + p.first_seen + " to " + p.last_seen;
+  return el("div", { class: "log-row " + kind },
+    el("div", {},
+      el("div", { class: "count" }, "×" + p.count.toLocaleString()),
+      el("div", { class: "k" }, p.id)),
+    el("div", {},
+      el("div", {}, badge(LEVEL_WORD[p.level] || p.level, levelKind(p.level)), " ",
+        el("span", { class: "muted" }, (p.service ? p.service + " · " : "") + "seen " + timesText(p.count) + " " + when)),
+      el("div", { class: "what" }, p.pattern),
+      p.note ? el("div", { class: "k" }, "💡 " + p.note) : null,
+      el("pre", {}, "Example: " + p.example + (p.latest ? "\nLatest:  " + p.latest : "") + (p.stack ? "\n" + p.stack : ""))));
 }
 
-function renderPatterns(patterns) {
-  $("patterns").replaceChildren(...patterns.map((p) => el("tr", {},
-    el("td", {}, el("code", {}, p.id)),
-    el("td", {}, p.level),
-    el("td", {}, p.count),
-    el("td", {}, p.first_seen + " / " + p.last_seen),
-    el("td", {}, el("code", {}, p.pattern), p.note ? el("div", { class: "muted" }, p.note) : null))));
+function evidence(ids, byId) {
+  return el("div", {}, ...ids.map((id) => byId[id]).filter(Boolean).map(logRow));
 }
+
+// The single most important error: the critical/error pattern the top cause
+// cites most often, otherwise the most frequent error overall.
+function keyError(patterns, topEvidence) {
+  const bad = patterns.filter((p) => p.level === "ERROR" || p.level === "CRITICAL");
+  const cited = bad.filter((p) => topEvidence.includes(p.id));
+  const pool = cited.length ? cited : bad;
+  return pool.sort((a, b) => b.count - a.count)[0];
+}
+
+const CONF = { high: [90, "#e98591"], medium: [60, "#f2b27c"], low: [30, "#b3a9d6"] };
 
 function render(data) {
   const s = data.summary, ai = data.ai;
   show("message", false);
-
   if (s.status === "empty") { show("results", false); return message("The input had no log lines.", true); }
+
   renderStats(s.stats);
-  renderPatterns(s.patterns || []);
+  $("patterns").replaceChildren(...(s.patterns || []).map(logRow));
   show("results", true);
 
   const aiParts = ["ai-card", "timeline-card", "causes-card", "steps-card"];
   if (!ai.ok) {
     aiParts.forEach((id) => show(id, false));
     $("patterns-box").open = true;
-    if (s.status === "no_errors") return message("No errors or warnings were found in these logs, so the AI was not asked.", false);
-    return message("No AI diagnosis: " + ai.detail + " The error patterns below are still available.", true);
+    if (s.status === "no_errors") return message("✅ No errors or warnings were found in these logs, so the AI was not asked.", false);
+    return message("No AI diagnosis: " + ai.detail + " The grouped error log below is still available.", true);
   }
   aiParts.forEach((id) => show(id, true));
   $("patterns-box").open = false;
 
   const a = ai.analysis;
   const byId = Object.fromEntries(s.patterns.map((p) => [p.id, p]));
-  $("summary").replaceChildren(
-    el("p", {}, a.summary),
-    el("div", { class: "muted" }, "Answered by " + ai.model + " · " + ai.usage.input_tokens.toLocaleString() +
-      " tokens in, " + ai.usage.output_tokens.toLocaleString() + " out" + (ai.attempts > 1 ? " · needed a retry" : "")));
 
+  // Red box: summary plus the key error.
+  $("summary").textContent = a.summary;
+  const k = keyError(s.patterns, a.hypotheses[0] ? a.hypotheses[0].evidence : []);
+  $("key-error").replaceChildren(k ? el("div", { class: "key-error" },
+    el("div", { class: "label" }, "Most important error"),
+    el("div", { class: "what" }, k.pattern),
+    el("div", { class: "muted" }, "Seen " + timesText(k.count) + (s.first_error_at ? " · first error at " + s.first_error_at : "") +
+      (k.service ? " · " + k.service : ""))) : "");
+  $("ai-meta").textContent = "Answered by " + ai.model + " · " + ai.usage.input_tokens.toLocaleString() + " tokens in, " +
+    ai.usage.output_tokens.toLocaleString() + " out" + (ai.attempts > 1 ? " · needed a retry" : "");
+
+  // Causes table.
+  $("causes").replaceChildren(...a.hypotheses.map((h, i) => {
+    const [pct, colour] = CONF[h.confidence] || CONF.low;
+    return el("tr", { class: i === 0 ? "top" : "" },
+      el("td", {}, el("div", { class: "rank" }, i + 1)),
+      el("td", {}, el("div", { class: "cause-title" }, h.cause),
+        el("details", { class: "evidence" }, el("summary", {}, "Evidence: ", ...h.evidence.map((id) => el("span", { class: "chip" }, id))),
+          evidence(h.evidence, byId))),
+      el("td", {}, badge(h.confidence, h.confidence),
+        el("div", { class: "bar" }, el("i", { style: "width:" + pct + "%;background:" + colour }))),
+      el("td", { class: "why" }, h.reasoning));
+  }));
+
+  // Next steps: blocks joined by arrows.
+  const steps = [];
+  a.next_steps.forEach((text, i) => {
+    if (i) steps.push(el("div", { class: "arrow", "aria-hidden": "true" }, "➜"));
+    steps.push(el("div", { class: "step c" + (i % 4) }, el("div", { class: "num" }, "Step " + (i + 1)), el("p", {}, text)));
+  });
+  $("steps").replaceChildren(...steps);
+
+  // Timeline.
   $("timeline").replaceChildren(...a.timeline.map((t) => el("details", { class: "event " + t.severity },
-    el("summary", {}, el("span", { class: "time" }, t.time), badge(t.severity, t.severity), " ", t.event),
-    patternEvidence(t.evidence, byId))));
-
-  $("causes").replaceChildren(...a.hypotheses.map((h, i) => el("div", { class: "hyp" },
-    el("div", {}, el("b", {}, "#" + (i + 1) + " "), badge(h.confidence + " confidence", h.confidence)),
-    el("div", { class: "cause" }, h.cause),
-    el("p", {}, h.reasoning),
-    el("details", {}, el("summary", {}, "Evidence: " + h.evidence.join(", ")), patternEvidence(h.evidence, byId)))));
-
-  $("steps").replaceChildren(...a.next_steps.map((step) => el("li", {}, step)));
+    el("summary", {}, el("span", { class: "time" }, t.time), badge(t.severity, t.severity), el("span", {}, t.event)),
+    evidence(t.evidence, byId))));
 }
 
 async function run() {
@@ -110,7 +140,7 @@ async function run() {
   if (file) form.append("file", file);
 
   $("go").disabled = true;
-  $("status").textContent = "Cleaning the logs and asking the AI… this can take up to a minute.";
+  $("status").replaceChildren(el("span", { class: "spinner" }), "Cleaning the logs and asking the AI… this can take up to a minute.");
   try {
     const res = await fetch("/api/analyze", { method: "POST", body: form });
     const data = await res.json().catch(() => ({}));
@@ -125,3 +155,7 @@ async function run() {
 }
 
 $("go").addEventListener("click", run);
+$("file").addEventListener("change", () => {
+  const f = $("file").files[0];
+  $("file-name").textContent = f ? f.name + " (" + Math.ceil(f.size / 1024) + " KB)" : "Max 5 MB";
+});
