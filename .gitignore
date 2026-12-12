@@ -1,0 +1,16 @@
+# Secrets: the real settings file must never be uploaded.
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors and OS
+.DS_Store
+.idea/
+.vscode/
+.claude/

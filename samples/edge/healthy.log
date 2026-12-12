@@ -1,0 +1,900 @@
+2026-12-20 09:00:00,107 INFO  [catalog-api] GET /api/search 200 96ms request_id=req-a66f6211 client=203.0.113.148
+2026-12-20 09:00:00,139 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:00:00,641 INFO  [catalog-api] GET /api/products/3129 200 144ms request_id=req-2c69eb25 client=203.0.113.42
+2026-12-20 09:00:01,044 INFO  [catalog-api] GET /api/products/2782 200 53ms request_id=req-4d0e59a1 client=203.0.113.183
+2026-12-20 09:00:01,722 INFO  [catalog-api] GET /api/products/4638 200 160ms request_id=req-dd236861 client=203.0.113.64
+2026-12-20 09:00:01,988 DEBUG [catalog-api] outbound headers: Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.Yl20PPuyC0WOtpywFla9CBMY.ZYyewwXFOci5tSeU X-Request-Id: req-eac019b1
+2026-12-20 09:00:02,154 INFO  [catalog-api] GET /api/search 201 45ms request_id=req-ab3d9459 client=203.0.113.232
+2026-12-20 09:00:02,262 DEBUG [catalog-api] cache hit key=item:3352 ttl=135s
+2026-12-20 09:00:02,359 INFO  [catalog-api] GET /api/search 200 63ms request_id=req-5022eae2 client=203.0.113.201
+2026-12-20 09:00:02,456 INFO  [catalog-api] GET /api/products/6894 304 118ms request_id=req-89e1fa6c client=203.0.113.68
+2026-12-20 09:00:02,970 INFO  [catalog-api] GET /api/search 200 116ms request_id=req-39f484fd client=203.0.113.238
+2026-12-20 09:00:06,276 INFO  [catalog-api] GET /api/search 200 77ms request_id=req-968e23a0 client=203.0.113.1
+2026-12-20 09:00:06,827 INFO  [catalog-api] GET /api/search 200 108ms request_id=req-993972e3 client=203.0.113.39
+2026-12-20 09:00:07,481 INFO  [catalog-api] GET /api/products/3370 200 72ms request_id=req-640a85a7 client=203.0.113.240
+2026-12-20 09:00:08,545 INFO  [catalog-api] POST /api/search 200 18ms request_id=req-8630c08f client=203.0.113.37
+2026-12-20 09:00:09,207 INFO  [catalog-api] GET /api/search 200 163ms request_id=req-0ecb0db7 client=203.0.113.190
+2026-12-20 09:00:10,502 INFO  [catalog-api] GET /api/products/4701 404 69ms request_id=req-305bbdb4 client=203.0.113.142
+2026-12-20 09:00:10,849 INFO  [catalog-api] GET /api/search 304 58ms request_id=req-182ed32e client=203.0.113.50
+2026-12-20 09:00:10,897 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:00:11,222 INFO  [catalog-api] GET /api/products/7216 201 164ms request_id=req-efd87800 client=203.0.113.245
+2026-12-20 09:00:11,689 DEBUG [catalog-api] cache hit key=item:6042 ttl=113s
+2026-12-20 09:00:13,072 INFO  [catalog-api] GET /api/products/3810 200 9ms request_id=req-192fb02a client=203.0.113.11
+2026-12-20 09:00:13,086 INFO  [catalog-api] GET /api/products/2077 200 96ms request_id=req-3f8aecb6 client=203.0.113.64
+2026-12-20 09:00:13,496 INFO  [catalog-api] GET /api/products/1554 200 165ms request_id=req-1ca72ca4 client=203.0.113.87
+2026-12-20 09:00:13,537 INFO  [catalog-api] GET /api/products/6749 200 75ms request_id=req-0cec974b client=203.0.113.202
+2026-12-20 09:00:13,857 INFO  [catalog-api] GET /api/search 200 15ms request_id=req-83d1d203 client=203.0.113.196
+2026-12-20 09:00:14,554 DEBUG [catalog-api] cache hit key=item:1884 ttl=7s
+2026-12-20 09:00:14,900 INFO  [catalog-api] GET /api/products/9052 200 50ms request_id=req-f9f892df client=203.0.113.60
+2026-12-20 09:00:15,300 INFO  [catalog-api] GET /api/products/2325 200 146ms request_id=req-ca566e1e client=203.0.113.7
+2026-12-20 09:00:16,225 INFO  [catalog-api] GET /api/search 200 46ms request_id=req-6e378cca client=203.0.113.90
+2026-12-20 09:00:16,762 INFO  [catalog-api] GET /api/products/8377 200 85ms request_id=req-27c927e3 client=203.0.113.50
+2026-12-20 09:00:17,388 INFO  [catalog-api] GET /api/products/3555 304 86ms request_id=req-953f4ff2 client=203.0.113.169
+2026-12-20 09:00:18,169 INFO  [catalog-api] GET /api/search 200 79ms request_id=req-63a13606 client=203.0.113.203
+2026-12-20 09:00:18,696 INFO  [catalog-api] GET /api/products/9199 404 78ms request_id=req-7296be69 client=203.0.113.192
+2026-12-20 09:00:19,136 INFO  [catalog-api] GET /api/products/4745 200 167ms request_id=req-164be36b client=203.0.113.41
+2026-12-20 09:00:19,346 INFO  [catalog-api] GET /api/search 200 107ms request_id=req-8ade50de client=203.0.113.28
+2026-12-20 09:00:20,318 INFO  [catalog-api] GET /api/products/3635 200 54ms request_id=req-8198b8ad client=203.0.113.134
+2026-12-20 09:00:20,458 INFO  [catalog-api] GET /api/search 200 134ms request_id=req-c1f50460 client=203.0.113.108
+2026-12-20 09:00:20,912 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:00:22,497 INFO  [catalog-api] POST /api/search 200 105ms request_id=req-f83c632c client=203.0.113.208
+2026-12-20 09:00:23,524 DEBUG [catalog-api] cache hit key=item:4164 ttl=245s
+2026-12-20 09:00:23,727 INFO  [catalog-api] GET /api/products/3396 200 166ms request_id=req-dc6fcac7 client=203.0.113.201
+2026-12-20 09:00:23,752 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:00:24,217 INFO  [catalog-api] GET /api/search 200 126ms request_id=req-0b43476a client=203.0.113.169
+2026-12-20 09:00:24,389 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:00:25,000 INFO  [catalog-api] POST /api/search 200 86ms request_id=req-c2da00fa client=203.0.113.65
+2026-12-20 09:00:26,272 INFO  [catalog-api] GET /api/products/4827 200 118ms request_id=req-52ec2e9c client=203.0.113.172
+2026-12-20 09:00:27,949 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:00:28,960 INFO  [catalog-api] GET /api/search 200 23ms request_id=req-b7e84327 client=203.0.113.15
+2026-12-20 09:00:29,386 INFO  [catalog-api] GET /api/products/9050 200 45ms request_id=req-8d0d79ad client=203.0.113.96
+2026-12-20 09:00:29,554 INFO  [catalog-api] GET /api/products/3957 200 165ms request_id=req-a00bfc17 client=203.0.113.194
+2026-12-20 09:00:29,685 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:00:30,227 INFO  [catalog-api] GET /api/search 200 96ms request_id=req-5c8e4540 client=203.0.113.75
+2026-12-20 09:00:31,104 INFO  [catalog-api] GET /api/search 404 132ms request_id=req-53713b2f client=203.0.113.23
+2026-12-20 09:00:31,545 DEBUG [catalog-api] cache hit key=item:1656 ttl=209s
+2026-12-20 09:00:32,395 DEBUG [catalog-api] cache hit key=item:7652 ttl=284s
+2026-12-20 09:00:32,633 INFO  [catalog-api] POST /api/search 200 124ms request_id=req-9ace99ab client=203.0.113.153
+2026-12-20 09:00:34,515 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:00:34,799 INFO  [catalog-api] GET /api/products/8501 200 47ms request_id=req-120cea5d client=203.0.113.202
+2026-12-20 09:00:35,372 INFO  [catalog-api] POST /api/search 200 8ms request_id=req-6ae0901c client=203.0.113.148
+2026-12-20 09:00:35,760 INFO  [catalog-api] POST /api/search 200 155ms request_id=req-9ff761a3 client=203.0.113.39
+2026-12-20 09:00:36,081 INFO  [catalog-api] POST /api/search 200 25ms request_id=req-317497be client=203.0.113.94
+2026-12-20 09:00:36,396 DEBUG [catalog-api] cache hit key=item:3372 ttl=48s
+2026-12-20 09:00:36,401 INFO  [catalog-api] GET /api/search 200 16ms request_id=req-b00ad14b client=203.0.113.43
+2026-12-20 09:00:37,235 INFO  [catalog-api] user login ok email=user3985@example.com ip=203.0.113.156
+2026-12-20 09:00:37,348 INFO  [catalog-api] GET /api/search 200 32ms request_id=req-5aa66cfc client=203.0.113.146
+2026-12-20 09:00:37,547 INFO  [catalog-api] GET /api/search 200 156ms request_id=req-59fd946e client=203.0.113.97
+2026-12-20 09:00:37,673 INFO  [catalog-api] GET /api/search 200 3ms request_id=req-542ecc42 client=203.0.113.228
+2026-12-20 09:00:37,962 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:00:38,574 INFO  [catalog-api] GET /api/search 201 91ms request_id=req-8876cbf4 client=203.0.113.15
+2026-12-20 09:00:38,839 INFO  [catalog-api] GET /api/search 200 5ms request_id=req-c71cc39e client=203.0.113.227
+2026-12-20 09:00:39,630 DEBUG [catalog-api] cache hit key=item:6259 ttl=249s
+2026-12-20 09:00:39,973 INFO  [catalog-api] GET /api/products/4099 200 26ms request_id=req-2b596820 client=203.0.113.127
+2026-12-20 09:00:40,408 INFO  [catalog-api] GET /api/products/7089 200 23ms request_id=req-295800fd client=203.0.113.125
+2026-12-20 09:00:41,913 INFO  [catalog-api] GET /api/products/5286 201 74ms request_id=req-6fcdf403 client=203.0.113.47
+2026-12-20 09:00:42,211 INFO  [catalog-api] GET /api/products/1835 200 97ms request_id=req-d7fe1961 client=203.0.113.246
+2026-12-20 09:00:42,433 INFO  [catalog-api] GET /api/search 304 174ms request_id=req-82d53b2f client=203.0.113.241
+2026-12-20 09:00:43,448 INFO  [catalog-api] GET /api/products/1770 200 134ms request_id=req-baf02cfa client=203.0.113.77
+2026-12-20 09:00:43,461 INFO  [catalog-api] GET /api/search 200 102ms request_id=req-17232a0b client=203.0.113.50
+2026-12-20 09:00:43,527 DEBUG [catalog-api] cache hit key=item:3571 ttl=117s
+2026-12-20 09:00:43,872 INFO  [catalog-api] GET /api/search 304 101ms request_id=req-da75d7a2 client=203.0.113.57
+2026-12-20 09:00:44,670 DEBUG [catalog-api] cache hit key=item:3953 ttl=236s
+2026-12-20 09:00:46,483 INFO  [catalog-api] GET /api/products/8192 200 71ms request_id=req-63094c41 client=203.0.113.117
+2026-12-20 09:00:47,408 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:00:48,348 INFO  [catalog-api] GET /api/products/4459 200 76ms request_id=req-1cf64336 client=203.0.113.107
+2026-12-20 09:00:50,245 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:00:50,449 INFO  [catalog-api] GET /api/search 200 132ms request_id=req-520d826e client=203.0.113.56
+2026-12-20 09:00:50,690 INFO  [catalog-api] GET /api/products/3262 200 136ms request_id=req-cb311974 client=203.0.113.53
+2026-12-20 09:00:50,867 INFO  [catalog-api] GET /api/products/6046 200 19ms request_id=req-b8de854a client=203.0.113.243
+2026-12-20 09:00:51,530 INFO  [catalog-api] GET /api/products/7709 201 125ms request_id=req-2a39f0b9 client=203.0.113.220
+2026-12-20 09:00:53,677 INFO  [catalog-api] POST /api/search 200 65ms request_id=req-dd5b6c0d client=203.0.113.245
+2026-12-20 09:00:53,852 DEBUG [catalog-api] cache hit key=item:8314 ttl=267s
+2026-12-20 09:00:54,427 INFO  [catalog-api] GET /api/products/1338 200 25ms request_id=req-3214d01b client=203.0.113.50
+2026-12-20 09:00:54,428 INFO  [catalog-api] POST /api/search 200 92ms request_id=req-db017841 client=203.0.113.104
+2026-12-20 09:00:54,656 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:00:54,691 INFO  [catalog-api] GET /api/products/4719 200 149ms request_id=req-76f0ab99 client=203.0.113.10
+2026-12-20 09:00:57,853 INFO  [catalog-api] GET /api/products/6951 200 64ms request_id=req-dbd9f568 client=203.0.113.84
+2026-12-20 09:01:00,832 INFO  [catalog-api] GET /api/search 200 5ms request_id=req-5816802f client=203.0.113.199
+2026-12-20 09:01:00,878 WARN  [catalog-api] cache miss ratio high: 45% over last 60s
+2026-12-20 09:01:01,025 INFO  [catalog-api] GET /api/products/1563 200 161ms request_id=req-4a48e948 client=203.0.113.112
+2026-12-20 09:01:01,312 INFO  [catalog-api] GET /api/products/5710 200 91ms request_id=req-a19f8478 client=203.0.113.38
+2026-12-20 09:01:01,399 INFO  [catalog-api] GET /api/products/5810 201 150ms request_id=req-4318d99a client=203.0.113.52
+2026-12-20 09:01:02,122 INFO  [catalog-api] GET /api/search 200 125ms request_id=req-74338690 client=203.0.113.91
+2026-12-20 09:01:02,867 INFO  [catalog-api] GET /api/products/6307 200 128ms request_id=req-4e300895 client=203.0.113.169
+2026-12-20 09:01:02,949 INFO  [catalog-api] GET /api/search 200 136ms request_id=req-3fb255a9 client=203.0.113.218
+2026-12-20 09:01:03,468 INFO  [catalog-api] GET /api/products/8786 200 164ms request_id=req-be2d0c97 client=203.0.113.247
+2026-12-20 09:01:03,665 WARN  [catalog-api] deprecated header X-Legacy-Auth used by client 203.0.113.39
+2026-12-20 09:01:03,768 INFO  [catalog-api] GET /api/search 200 120ms request_id=req-45589a0b client=203.0.113.254
+2026-12-20 09:01:05,427 INFO  [catalog-api] POST /api/search 200 40ms request_id=req-663d5f93 client=203.0.113.84
+2026-12-20 09:01:05,670 INFO  [catalog-api] POST /api/search 200 130ms request_id=req-48496db6 client=203.0.113.119
+2026-12-20 09:01:07,279 INFO  [catalog-api] GET /api/search 200 137ms request_id=req-368ae236 client=203.0.113.103
+2026-12-20 09:01:10,257 INFO  [catalog-api] GET /api/search 200 95ms request_id=req-5fd81ebd client=203.0.113.254
+2026-12-20 09:01:10,675 INFO  [catalog-api] GET /api/search 200 56ms request_id=req-832a95fa client=203.0.113.11
+2026-12-20 09:01:10,839 INFO  [catalog-api] GET /api/products/1045 200 179ms request_id=req-8e61002c client=203.0.113.146
+2026-12-20 09:01:11,101 INFO  [catalog-api] GET /api/products/4252 200 34ms request_id=req-28801f77 client=203.0.113.111
+2026-12-20 09:01:11,529 DEBUG [catalog-api] cache hit key=item:2017 ttl=11s
+2026-12-20 09:01:12,024 INFO  [catalog-api] GET /api/search 200 46ms request_id=req-0adf1390 client=203.0.113.57
+2026-12-20 09:01:12,698 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:01:12,973 INFO  [catalog-api] GET /api/products/8203 200 64ms request_id=req-30ed5ed4 client=203.0.113.155
+2026-12-20 09:01:13,705 INFO  [catalog-api] POST /api/search 200 152ms request_id=req-34e7c325 client=203.0.113.48
+2026-12-20 09:01:14,224 INFO  [catalog-api] GET /api/search 200 139ms request_id=req-d5af6e86 client=203.0.113.120
+2026-12-20 09:01:14,281 INFO  [catalog-api] GET /api/products/8136 200 173ms request_id=req-0c3238c8 client=203.0.113.120
+2026-12-20 09:01:15,524 DEBUG [catalog-api] cache hit key=item:4935 ttl=86s
+2026-12-20 09:01:16,223 INFO  [catalog-api] GET /api/products/7638 200 151ms request_id=req-3f8372b4 client=203.0.113.231
+2026-12-20 09:01:16,386 INFO  [catalog-api] POST /api/search 200 57ms request_id=req-2ca1dbc0 client=203.0.113.184
+2026-12-20 09:01:16,780 INFO  [catalog-api] GET /api/search 200 48ms request_id=req-c33e1ecc client=203.0.113.50
+2026-12-20 09:01:17,534 INFO  [catalog-api] POST /api/search 200 105ms request_id=req-46eced24 client=203.0.113.8
+2026-12-20 09:01:17,604 INFO  [catalog-api] POST /api/search 200 121ms request_id=req-3d5a21eb client=203.0.113.183
+2026-12-20 09:01:17,733 INFO  [catalog-api] GET /api/search 200 80ms request_id=req-2b8af937 client=203.0.113.134
+2026-12-20 09:01:17,891 INFO  [catalog-api] GET /api/search 200 170ms request_id=req-40d9031c client=203.0.113.54
+2026-12-20 09:01:18,590 DEBUG [catalog-api] cache hit key=item:6663 ttl=49s
+2026-12-20 09:01:18,644 INFO  [catalog-api] POST /api/search 200 111ms request_id=req-758bda8a client=203.0.113.53
+2026-12-20 09:01:19,563 INFO  [catalog-api] GET /api/products/9020 200 14ms request_id=req-fd822c34 client=203.0.113.247
+2026-12-20 09:01:19,855 INFO  [catalog-api] GET /api/search 200 82ms request_id=req-2a77b0b2 client=203.0.113.165
+2026-12-20 09:01:22,280 INFO  [catalog-api] GET /api/search 200 147ms request_id=req-3a16fa2f client=203.0.113.215
+2026-12-20 09:01:23,584 DEBUG [catalog-api] cache hit key=item:4380 ttl=63s
+2026-12-20 09:01:23,757 INFO  [catalog-api] GET /api/products/6906 200 14ms request_id=req-043b7157 client=203.0.113.93
+2026-12-20 09:01:24,424 INFO  [catalog-api] GET /api/products/1746 200 127ms request_id=req-1bf91763 client=203.0.113.140
+2026-12-20 09:01:24,821 INFO  [catalog-api] GET /api/search 200 170ms request_id=req-ba1b0625 client=203.0.113.247
+2026-12-20 09:01:25,044 INFO  [catalog-api] GET /api/products/2674 200 82ms request_id=req-b52d5585 client=203.0.113.213
+2026-12-20 09:01:25,146 INFO  [catalog-api] GET /api/products/1675 200 163ms request_id=req-ef6036bf client=203.0.113.155
+2026-12-20 09:01:25,787 INFO  [catalog-api] GET /api/products/3324 200 44ms request_id=req-2a6fd735 client=203.0.113.9
+2026-12-20 09:01:26,553 DEBUG [catalog-api] cache hit key=item:9376 ttl=222s
+2026-12-20 09:01:27,704 INFO  [catalog-api] GET /api/products/1906 200 110ms request_id=req-e10f2b60 client=203.0.113.206
+2026-12-20 09:01:27,829 INFO  [catalog-api] GET /api/search 200 135ms request_id=req-7fedff9c client=203.0.113.16
+2026-12-20 09:01:27,961 DEBUG [catalog-api] cache hit key=item:6431 ttl=157s
+2026-12-20 09:01:28,455 INFO  [catalog-api] GET /api/search 200 79ms request_id=req-d8ad3bb2 client=203.0.113.149
+2026-12-20 09:01:29,130 INFO  [catalog-api] GET /api/search 200 104ms request_id=req-43f3b3da client=203.0.113.49
+2026-12-20 09:01:29,620 INFO  [catalog-api] POST /api/search 200 141ms request_id=req-91891617 client=203.0.113.222
+2026-12-20 09:01:29,677 INFO  [catalog-api] GET /api/products/9440 200 178ms request_id=req-62f9c2c0 client=203.0.113.61
+2026-12-20 09:01:30,509 INFO  [catalog-api] GET /api/products/1248 200 57ms request_id=req-712e1f31 client=203.0.113.187
+2026-12-20 09:01:30,552 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:01:30,690 INFO  [catalog-api] GET /api/search 200 98ms request_id=req-8857d555 client=203.0.113.155
+2026-12-20 09:01:30,758 INFO  [catalog-api] GET /api/products/5171 200 180ms request_id=req-7d9101c2 client=203.0.113.142
+2026-12-20 09:01:31,190 INFO  [catalog-api] user login ok email=user3120@example.com ip=203.0.113.215
+2026-12-20 09:01:31,993 INFO  [catalog-api] GET /api/search 200 71ms request_id=req-f0528dc0 client=203.0.113.47
+2026-12-20 09:01:32,627 INFO  [catalog-api] GET /api/search 200 117ms request_id=req-6d9153e9 client=203.0.113.12
+2026-12-20 09:01:32,667 INFO  [catalog-api] GET /api/search 200 93ms request_id=req-55733e9a client=203.0.113.187
+2026-12-20 09:01:34,519 INFO  [catalog-api] POST /api/search 200 70ms request_id=req-5992bee1 client=203.0.113.52
+2026-12-20 09:01:36,863 DEBUG [catalog-api] cache hit key=item:2621 ttl=190s
+2026-12-20 09:01:36,869 DEBUG [catalog-api] cache hit key=item:4900 ttl=77s
+2026-12-20 09:01:36,879 INFO  [catalog-api] GET /api/search 200 165ms request_id=req-3db5baec client=203.0.113.129
+2026-12-20 09:01:36,994 INFO  [catalog-api] GET /api/products/4847 404 41ms request_id=req-20d77942 client=203.0.113.17
+2026-12-20 09:01:37,381 INFO  [catalog-api] GET /api/search 200 90ms request_id=req-13e9457f client=203.0.113.177
+2026-12-20 09:01:37,947 INFO  [catalog-api] GET /api/products/8938 200 47ms request_id=req-44024b36 client=203.0.113.52
+2026-12-20 09:01:38,213 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:01:40,225 INFO  [catalog-api] GET /api/products/4222 200 17ms request_id=req-f91ce523 client=203.0.113.138
+2026-12-20 09:01:40,399 INFO  [catalog-api] GET /api/products/6290 201 57ms request_id=req-5d079c2d client=203.0.113.204
+2026-12-20 09:01:40,829 INFO  [catalog-api] GET /api/search 200 121ms request_id=req-d05a56bd client=203.0.113.41
+2026-12-20 09:01:41,556 INFO  [catalog-api] GET /api/products/4448 200 26ms request_id=req-555ad2f9 client=203.0.113.59
+2026-12-20 09:01:42,002 DEBUG [catalog-api] cache hit key=item:5224 ttl=249s
+2026-12-20 09:01:43,408 DEBUG [catalog-api] cache hit key=item:6066 ttl=286s
+2026-12-20 09:01:45,730 DEBUG [catalog-api] outbound headers: Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.CrG6iaDOVw9oUfbidFIl6wjl.T5kbWp8ENvXCu4gT X-Request-Id: req-1a6d096e
+2026-12-20 09:01:46,739 INFO  [catalog-api] user login ok email=user1836@example.com ip=203.0.113.8
+2026-12-20 09:01:47,113 INFO  [catalog-api] POST /api/search 200 86ms request_id=req-ca4f392d client=203.0.113.223
+2026-12-20 09:01:48,435 DEBUG [catalog-api] cache hit key=item:3236 ttl=158s
+2026-12-20 09:01:49,763 INFO  [catalog-api] GET /api/search 200 44ms request_id=req-59f30cdb client=203.0.113.12
+2026-12-20 09:01:49,864 DEBUG [catalog-api] cache hit key=item:8193 ttl=98s
+2026-12-20 09:01:51,087 INFO  [catalog-api] GET /api/products/5875 200 31ms request_id=req-2e2485c7 client=203.0.113.102
+2026-12-20 09:01:51,307 INFO  [catalog-api] GET /api/search 304 11ms request_id=req-93a0299b client=203.0.113.187
+2026-12-20 09:01:52,387 INFO  [catalog-api] GET /api/search 200 127ms request_id=req-f8038a8f client=203.0.113.136
+2026-12-20 09:01:53,673 INFO  [catalog-api] GET /api/search 200 60ms request_id=req-b4241086 client=203.0.113.143
+2026-12-20 09:01:53,743 INFO  [catalog-api] user login ok email=user2189@example.com ip=203.0.113.3
+2026-12-20 09:01:53,909 INFO  [catalog-api] GET /api/products/8434 200 143ms request_id=req-56fb4686 client=203.0.113.39
+2026-12-20 09:01:55,444 INFO  [catalog-api] GET /api/search 200 165ms request_id=req-09e49633 client=203.0.113.30
+2026-12-20 09:01:55,815 INFO  [catalog-api] GET /api/products/1811 200 145ms request_id=req-5a85f0bd client=203.0.113.131
+2026-12-20 09:01:57,446 INFO  [catalog-api] GET /api/search 200 99ms request_id=req-51f4ad1c client=203.0.113.171
+2026-12-20 09:01:58,023 INFO  [catalog-api] GET /api/search 200 92ms request_id=req-8732e888 client=203.0.113.209
+2026-12-20 09:01:58,387 INFO  [catalog-api] GET /api/products/3497 200 120ms request_id=req-2fdae55d client=203.0.113.110
+2026-12-20 09:01:58,847 INFO  [catalog-api] GET /api/products/5120 200 96ms request_id=req-5c8716fb client=203.0.113.116
+2026-12-20 09:01:59,514 INFO  [catalog-api] GET /api/products/9476 200 177ms request_id=req-27a98c48 client=203.0.113.1
+2026-12-20 09:01:59,550 INFO  [catalog-api] GET /api/products/3923 200 142ms request_id=req-453d1ad3 client=203.0.113.109
+2026-12-20 09:02:00,588 INFO  [catalog-api] user login ok email=user2380@example.com ip=203.0.113.159
+2026-12-20 09:02:01,060 DEBUG [catalog-api] cache hit key=item:1719 ttl=231s
+2026-12-20 09:02:02,044 INFO  [catalog-api] GET /api/products/5837 304 113ms request_id=req-ac569e3f client=203.0.113.183
+2026-12-20 09:02:02,065 INFO  [catalog-api] GET /api/products/4328 200 21ms request_id=req-1766eac1 client=203.0.113.145
+2026-12-20 09:02:02,385 INFO  [catalog-api] GET /api/search 200 19ms request_id=req-778dab60 client=203.0.113.175
+2026-12-20 09:02:02,624 INFO  [catalog-api] GET /api/search 200 59ms request_id=req-d907d37d client=203.0.113.52
+2026-12-20 09:02:03,130 DEBUG [catalog-api] cache hit key=item:8910 ttl=33s
+2026-12-20 09:02:03,131 INFO  [catalog-api] GET /api/search 200 163ms request_id=req-2580f445 client=203.0.113.66
+2026-12-20 09:02:03,575 INFO  [catalog-api] GET /api/search 200 16ms request_id=req-43668423 client=203.0.113.167
+2026-12-20 09:02:04,441 INFO  [catalog-api] GET /api/search 200 90ms request_id=req-3e805869 client=203.0.113.83
+2026-12-20 09:02:04,723 INFO  [catalog-api] GET /api/products/8194 200 56ms request_id=req-c97e7e06 client=203.0.113.164
+2026-12-20 09:02:05,257 INFO  [catalog-api] GET /api/products/2178 200 130ms request_id=req-2e8c7aa4 client=203.0.113.55
+2026-12-20 09:02:05,902 INFO  [catalog-api] GET /api/products/3388 200 55ms request_id=req-873103db client=203.0.113.114
+2026-12-20 09:02:06,425 INFO  [catalog-api] GET /api/products/1928 201 37ms request_id=req-0d439582 client=203.0.113.234
+2026-12-20 09:02:06,625 INFO  [catalog-api] GET /api/products/3488 204 173ms request_id=req-f606a381 client=203.0.113.119
+2026-12-20 09:02:07,769 INFO  [catalog-api] GET /api/products/8042 200 105ms request_id=req-1d1eff84 client=203.0.113.90
+2026-12-20 09:02:09,577 INFO  [catalog-api] POST /api/search 200 80ms request_id=req-98124ed3 client=203.0.113.237
+2026-12-20 09:02:10,587 INFO  [catalog-api] GET /api/products/1021 200 41ms request_id=req-a0573b2c client=203.0.113.77
+2026-12-20 09:02:11,752 DEBUG [catalog-api] cache hit key=item:8454 ttl=53s
+2026-12-20 09:02:12,015 DEBUG [catalog-api] cache hit key=item:2850 ttl=87s
+2026-12-20 09:02:12,277 INFO  [catalog-api] POST /api/search 200 27ms request_id=req-6b6d1bb5 client=203.0.113.170
+2026-12-20 09:02:12,865 INFO  [catalog-api] user login ok email=user2717@example.com ip=203.0.113.2
+2026-12-20 09:02:13,825 DEBUG [catalog-api] cache hit key=item:8868 ttl=160s
+2026-12-20 09:02:13,943 INFO  [catalog-api] GET /api/products/2745 200 32ms request_id=req-24853904 client=203.0.113.244
+2026-12-20 09:02:13,994 INFO  [catalog-api] GET /api/search 201 139ms request_id=req-8e0f7c9b client=203.0.113.59
+2026-12-20 09:02:14,149 INFO  [catalog-api] GET /api/products/3517 200 10ms request_id=req-69191a33 client=203.0.113.199
+2026-12-20 09:02:16,043 DEBUG [catalog-api] cache hit key=item:2018 ttl=130s
+2026-12-20 09:02:16,071 INFO  [catalog-api] POST /api/search 200 180ms request_id=req-241c925e client=203.0.113.202
+2026-12-20 09:02:16,107 INFO  [catalog-api] GET /api/products/5011 200 133ms request_id=req-a252335f client=203.0.113.1
+2026-12-20 09:02:17,964 DEBUG [catalog-api] cache hit key=item:8859 ttl=24s
+2026-12-20 09:02:18,485 INFO  [catalog-api] GET /api/search 200 53ms request_id=req-d056af9c client=203.0.113.127
+2026-12-20 09:02:18,828 INFO  [catalog-api] POST /api/search 200 80ms request_id=req-ebdc96dc client=203.0.113.223
+2026-12-20 09:02:18,830 INFO  [catalog-api] GET /api/products/2114 304 67ms request_id=req-cd398e9e client=203.0.113.228
+2026-12-20 09:02:19,174 DEBUG [catalog-api] cache hit key=item:7422 ttl=207s
+2026-12-20 09:02:19,546 DEBUG [catalog-api] cache hit key=item:6613 ttl=199s
+2026-12-20 09:02:19,685 INFO  [catalog-api] GET /api/products/4741 200 89ms request_id=req-ae6449fe client=203.0.113.122
+2026-12-20 09:02:20,001 INFO  [catalog-api] POST /api/search 200 24ms request_id=req-5d9414b7 client=203.0.113.170
+2026-12-20 09:02:20,319 INFO  [catalog-api] GET /api/products/2977 200 163ms request_id=req-0d24f53e client=203.0.113.157
+2026-12-20 09:02:20,517 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:02:20,860 DEBUG [catalog-api] outbound headers: Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.tt2XL18ya0gpJOTP9TUPiUpz.FuqssRQ6YdOEQb23 X-Request-Id: req-1648297f
+2026-12-20 09:02:23,061 INFO  [catalog-api] GET /api/products/5447 200 153ms request_id=req-e8f29fa3 client=203.0.113.198
+2026-12-20 09:02:23,475 INFO  [catalog-api] GET /api/search 200 176ms request_id=req-a7f5e5d7 client=203.0.113.13
+2026-12-20 09:02:24,323 DEBUG [catalog-api] cache hit key=item:6689 ttl=76s
+2026-12-20 09:02:24,383 INFO  [catalog-api] GET /api/products/3656 200 136ms request_id=req-24046ff2 client=203.0.113.80
+2026-12-20 09:02:25,327 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:02:26,457 INFO  [catalog-api] GET /api/search 200 95ms request_id=req-66f43e7d client=203.0.113.164
+2026-12-20 09:02:26,667 INFO  [catalog-api] POST /api/search 200 123ms request_id=req-ad616b6c client=203.0.113.218
+2026-12-20 09:02:27,204 INFO  [catalog-api] GET /api/search 200 148ms request_id=req-495fee19 client=203.0.113.213
+2026-12-20 09:02:28,235 INFO  [catalog-api] GET /api/products/6029 200 48ms request_id=req-fabc6fb5 client=203.0.113.101
+2026-12-20 09:02:28,384 INFO  [catalog-api] GET /api/search 200 39ms request_id=req-88ae2516 client=203.0.113.129
+2026-12-20 09:02:28,457 INFO  [catalog-api] GET /api/products/8086 200 149ms request_id=req-bcad23d3 client=203.0.113.32
+2026-12-20 09:02:28,568 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:02:29,072 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:02:29,079 DEBUG [catalog-api] cache hit key=item:7241 ttl=152s
+2026-12-20 09:02:29,096 INFO  [catalog-api] GET /api/search 200 157ms request_id=req-d4331afc client=203.0.113.93
+2026-12-20 09:02:29,594 INFO  [catalog-api] GET /api/products/2996 200 86ms request_id=req-37c78f99 client=203.0.113.9
+2026-12-20 09:02:30,269 INFO  [catalog-api] GET /api/search 200 90ms request_id=req-f838d4f9 client=203.0.113.183
+2026-12-20 09:02:30,628 INFO  [catalog-api] GET /api/products/1464 200 71ms request_id=req-61ab9689 client=203.0.113.58
+2026-12-20 09:02:31,076 INFO  [catalog-api] GET /api/products/7084 304 87ms request_id=req-a4a96fe9 client=203.0.113.49
+2026-12-20 09:02:31,100 INFO  [catalog-api] GET /api/products/2833 200 75ms request_id=req-c1e0ccbc client=203.0.113.52
+2026-12-20 09:02:31,316 INFO  [catalog-api] GET /api/search 200 7ms request_id=req-130dba45 client=203.0.113.42
+2026-12-20 09:02:31,354 INFO  [catalog-api] GET /api/search 200 47ms request_id=req-b60bc5d5 client=203.0.113.227
+2026-12-20 09:02:32,364 INFO  [catalog-api] GET /api/products/6531 200 124ms request_id=req-efd8465a client=203.0.113.241
+2026-12-20 09:02:32,948 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:02:33,356 DEBUG [catalog-api] cache hit key=item:9503 ttl=228s
+2026-12-20 09:02:34,209 DEBUG [catalog-api] cache hit key=item:7293 ttl=87s
+2026-12-20 09:02:34,353 DEBUG [catalog-api] cache hit key=item:8154 ttl=73s
+2026-12-20 09:02:35,014 INFO  [catalog-api] GET /api/products/4506 200 139ms request_id=req-60dc70e8 client=203.0.113.19
+2026-12-20 09:02:35,165 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:02:35,504 INFO  [catalog-api] GET /api/search 201 4ms request_id=req-3e619237 client=203.0.113.150
+2026-12-20 09:02:35,618 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:02:35,755 INFO  [catalog-api] GET /api/search 200 123ms request_id=req-2adfb7e9 client=203.0.113.31
+2026-12-20 09:02:35,968 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:02:36,101 INFO  [catalog-api] GET /api/products/4909 200 61ms request_id=req-09b3ba3e client=203.0.113.52
+2026-12-20 09:02:36,669 DEBUG [catalog-api] cache hit key=item:1623 ttl=243s
+2026-12-20 09:02:37,303 INFO  [catalog-api] GET /api/products/4597 200 14ms request_id=req-eae420c1 client=203.0.113.250
+2026-12-20 09:02:37,647 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:02:37,945 INFO  [catalog-api] GET /api/products/9668 200 134ms request_id=req-58f6e10a client=203.0.113.22
+2026-12-20 09:02:38,501 INFO  [catalog-api] GET /api/products/1888 200 160ms request_id=req-460b0dc7 client=203.0.113.32
+2026-12-20 09:02:38,854 DEBUG [catalog-api] cache hit key=item:4393 ttl=224s
+2026-12-20 09:02:38,934 WARN  [catalog-api] deprecated header X-Legacy-Auth used by client 203.0.113.157
+2026-12-20 09:02:39,334 DEBUG [catalog-api] outbound headers: Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.HvfT00gwsVjL8VaehQLGCzLO.4TX4ZSbQ0A2l6BRp X-Request-Id: req-45517fae
+2026-12-20 09:02:39,338 DEBUG [catalog-api] cache hit key=item:6340 ttl=145s
+2026-12-20 09:02:39,436 DEBUG [catalog-api] cache hit key=item:1215 ttl=216s
+2026-12-20 09:02:40,715 INFO  [catalog-api] GET /api/search 200 87ms request_id=req-0c35120d client=203.0.113.109
+2026-12-20 09:02:41,194 INFO  [catalog-api] GET /api/search 304 44ms request_id=req-30a3ee8c client=203.0.113.162
+2026-12-20 09:02:41,263 INFO  [catalog-api] GET /api/products/4572 200 6ms request_id=req-b61f992f client=203.0.113.73
+2026-12-20 09:02:42,267 DEBUG [catalog-api] cache hit key=item:5071 ttl=179s
+2026-12-20 09:02:42,612 INFO  [catalog-api] GET /api/products/2503 200 56ms request_id=req-a9ab2116 client=203.0.113.20
+2026-12-20 09:02:43,388 INFO  [catalog-api] GET /api/products/9776 200 95ms request_id=req-18ba8ee7 client=203.0.113.231
+2026-12-20 09:02:45,093 INFO  [catalog-api] GET /api/search 200 116ms request_id=req-fed7536c client=203.0.113.28
+2026-12-20 09:02:45,378 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:02:46,150 DEBUG [catalog-api] cache hit key=item:6497 ttl=147s
+2026-12-20 09:02:46,509 INFO  [catalog-api] GET /api/products/2190 201 43ms request_id=req-ca4407d0 client=203.0.113.66
+2026-12-20 09:02:47,052 INFO  [catalog-api] GET /api/products/2016 200 6ms request_id=req-4ee5825b client=203.0.113.95
+2026-12-20 09:02:47,651 INFO  [catalog-api] GET /api/products/5068 201 45ms request_id=req-46c33365 client=203.0.113.165
+2026-12-20 09:02:47,883 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:02:49,159 INFO  [catalog-api] GET /api/products/1828 200 99ms request_id=req-d30717b1 client=203.0.113.31
+2026-12-20 09:02:49,980 INFO  [catalog-api] GET /api/products/4780 200 18ms request_id=req-1157e813 client=203.0.113.191
+2026-12-20 09:02:50,757 INFO  [catalog-api] POST /api/search 200 17ms request_id=req-32d314e7 client=203.0.113.188
+2026-12-20 09:02:51,373 INFO  [catalog-api] POST /api/search 200 95ms request_id=req-1b748ace client=203.0.113.165
+2026-12-20 09:02:51,724 INFO  [catalog-api] GET /api/products/9800 200 130ms request_id=req-a256e50d client=203.0.113.169
+2026-12-20 09:02:52,762 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:02:53,765 INFO  [catalog-api] GET /api/products/1256 200 23ms request_id=req-7d4fd453 client=203.0.113.17
+2026-12-20 09:02:53,899 INFO  [catalog-api] GET /api/products/1206 200 126ms request_id=req-378f7f93 client=203.0.113.214
+2026-12-20 09:02:53,976 INFO  [catalog-api] POST /api/search 304 85ms request_id=req-026b9c3d client=203.0.113.40
+2026-12-20 09:02:54,513 INFO  [catalog-api] GET /api/search 200 101ms request_id=req-231f2289 client=203.0.113.227
+2026-12-20 09:02:55,779 DEBUG [catalog-api] cache hit key=item:3748 ttl=124s
+2026-12-20 09:02:55,835 INFO  [catalog-api] GET /api/products/8412 200 67ms request_id=req-eadf4f60 client=203.0.113.235
+2026-12-20 09:02:56,206 DEBUG [catalog-api] cache hit key=item:1286 ttl=153s
+2026-12-20 09:02:56,269 INFO  [catalog-api] GET /api/products/3267 200 138ms request_id=req-64ab9778 client=203.0.113.175
+2026-12-20 09:02:56,959 DEBUG [catalog-api] cache hit key=item:9550 ttl=290s
+2026-12-20 09:02:58,663 INFO  [catalog-api] GET /api/products/5150 200 49ms request_id=req-dfa6f4db client=203.0.113.15
+2026-12-20 09:02:59,860 INFO  [catalog-api] GET /api/search 200 5ms request_id=req-75cfe75f client=203.0.113.251
+2026-12-20 09:03:00,501 INFO  [catalog-api] GET /api/products/9889 200 37ms request_id=req-e3b5ac23 client=203.0.113.56
+2026-12-20 09:03:00,912 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:03:01,170 INFO  [catalog-api] GET /api/products/7654 200 168ms request_id=req-19f95b62 client=203.0.113.124
+2026-12-20 09:03:02,269 INFO  [catalog-api] GET /api/products/7455 200 164ms request_id=req-cdaabf3c client=203.0.113.78
+2026-12-20 09:03:02,546 INFO  [catalog-api] GET /api/products/2060 200 173ms request_id=req-e9308b41 client=203.0.113.2
+2026-12-20 09:03:02,650 DEBUG [catalog-api] cache hit key=item:2405 ttl=132s
+2026-12-20 09:03:03,003 INFO  [catalog-api] GET /api/products/3859 200 63ms request_id=req-01ef2585 client=203.0.113.107
+2026-12-20 09:03:04,438 DEBUG [catalog-api] cache hit key=item:5235 ttl=175s
+2026-12-20 09:03:04,557 INFO  [catalog-api] GET /api/products/5325 200 26ms request_id=req-10f2d582 client=203.0.113.155
+2026-12-20 09:03:05,089 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:03:05,728 INFO  [catalog-api] GET /api/products/3521 200 111ms request_id=req-6b3cc193 client=203.0.113.182
+2026-12-20 09:03:07,029 INFO  [catalog-api] GET /api/search 200 123ms request_id=req-92391a34 client=203.0.113.109
+2026-12-20 09:03:07,195 INFO  [catalog-api] POST /api/search 200 59ms request_id=req-83b732ff client=203.0.113.231
+2026-12-20 09:03:07,317 INFO  [catalog-api] GET /api/products/2016 200 89ms request_id=req-dbfc45b0 client=203.0.113.156
+2026-12-20 09:03:08,248 INFO  [catalog-api] GET /api/search 200 47ms request_id=req-ee731885 client=203.0.113.184
+2026-12-20 09:03:08,488 INFO  [catalog-api] POST /api/search 200 102ms request_id=req-61c87df6 client=203.0.113.181
+2026-12-20 09:03:09,646 INFO  [catalog-api] GET /api/search 200 119ms request_id=req-1e2df81a client=203.0.113.9
+2026-12-20 09:03:09,890 INFO  [catalog-api] GET /api/products/6583 200 24ms request_id=req-2bbb0ea8 client=203.0.113.180
+2026-12-20 09:03:11,115 INFO  [catalog-api] GET /api/products/9713 200 107ms request_id=req-22c6513f client=203.0.113.30
+2026-12-20 09:03:11,729 INFO  [catalog-api] POST /api/search 200 76ms request_id=req-c63cbe7d client=203.0.113.132
+2026-12-20 09:03:14,299 INFO  [catalog-api] GET /api/products/1453 200 123ms request_id=req-dbf95bda client=203.0.113.169
+2026-12-20 09:03:15,455 INFO  [catalog-api] GET /api/products/4796 200 5ms request_id=req-c400f35e client=203.0.113.244
+2026-12-20 09:03:15,589 INFO  [catalog-api] GET /api/search 200 61ms request_id=req-0acc9eda client=203.0.113.14
+2026-12-20 09:03:15,680 WARN  [catalog-api] deprecated header X-Legacy-Auth used by client 203.0.113.187
+2026-12-20 09:03:15,802 INFO  [catalog-api] GET /api/products/6026 200 170ms request_id=req-5643ba0e client=203.0.113.45
+2026-12-20 09:03:16,349 DEBUG [catalog-api] cache hit key=item:3278 ttl=282s
+2026-12-20 09:03:16,679 INFO  [catalog-api] GET /api/products/9974 304 89ms request_id=req-77bdb511 client=203.0.113.227
+2026-12-20 09:03:17,545 INFO  [catalog-api] GET /api/products/4720 200 160ms request_id=req-1b376cf4 client=203.0.113.162
+2026-12-20 09:03:17,798 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:03:18,898 INFO  [catalog-api] GET /api/search 200 93ms request_id=req-919d876e client=203.0.113.171
+2026-12-20 09:03:19,018 INFO  [catalog-api] GET /api/products/6936 200 171ms request_id=req-b1e096b6 client=203.0.113.24
+2026-12-20 09:03:19,510 INFO  [catalog-api] GET /api/search 200 59ms request_id=req-c905fb2a client=203.0.113.20
+2026-12-20 09:03:22,830 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:03:22,921 INFO  [catalog-api] GET /api/search 304 128ms request_id=req-88a2ff8c client=203.0.113.47
+2026-12-20 09:03:23,441 INFO  [catalog-api] GET /api/products/6926 200 17ms request_id=req-308eef8e client=203.0.113.144
+2026-12-20 09:03:23,469 INFO  [catalog-api] GET /api/products/8180 200 111ms request_id=req-2b933a0c client=203.0.113.206
+2026-12-20 09:03:23,491 INFO  [catalog-api] GET /api/products/4883 200 62ms request_id=req-829e39bb client=203.0.113.183
+2026-12-20 09:03:24,032 INFO  [catalog-api] GET /api/products/5465 200 111ms request_id=req-e0f711ca client=203.0.113.37
+2026-12-20 09:03:25,173 INFO  [catalog-api] GET /api/products/4546 404 89ms request_id=req-6bf3d564 client=203.0.113.163
+2026-12-20 09:03:25,581 INFO  [catalog-api] GET /api/products/3335 200 83ms request_id=req-146dc974 client=203.0.113.133
+2026-12-20 09:03:25,622 INFO  [catalog-api] GET /api/products/9194 200 21ms request_id=req-5611b5bd client=203.0.113.166
+2026-12-20 09:03:26,197 INFO  [catalog-api] GET /api/products/1682 200 125ms request_id=req-5ae6648a client=203.0.113.189
+2026-12-20 09:03:26,376 INFO  [catalog-api] GET /api/products/6994 200 105ms request_id=req-c9a5f862 client=203.0.113.30
+2026-12-20 09:03:28,200 INFO  [catalog-api] GET /api/products/6295 200 115ms request_id=req-75e58ea7 client=203.0.113.86
+2026-12-20 09:03:28,433 INFO  [catalog-api] GET /api/search 200 95ms request_id=req-ca0e47f6 client=203.0.113.20
+2026-12-20 09:03:28,531 INFO  [catalog-api] GET /api/products/3303 200 61ms request_id=req-361fe128 client=203.0.113.250
+2026-12-20 09:03:30,244 INFO  [catalog-api] GET /api/products/8111 200 13ms request_id=req-bd61dc9f client=203.0.113.10
+2026-12-20 09:03:30,880 INFO  [catalog-api] GET /api/products/3035 200 86ms request_id=req-ba1229af client=203.0.113.93
+2026-12-20 09:03:32,270 INFO  [catalog-api] GET /api/search 200 62ms request_id=req-70ae2eca client=203.0.113.168
+2026-12-20 09:03:33,337 INFO  [catalog-api] GET /api/products/8202 200 150ms request_id=req-070aa820 client=203.0.113.202
+2026-12-20 09:03:33,950 INFO  [catalog-api] GET /api/products/9138 200 101ms request_id=req-2a8ebfd5 client=203.0.113.181
+2026-12-20 09:03:33,977 INFO  [catalog-api] GET /api/search 200 151ms request_id=req-e9564ecc client=203.0.113.211
+2026-12-20 09:03:35,262 INFO  [catalog-api] GET /api/search 200 159ms request_id=req-598fdf7d client=203.0.113.12
+2026-12-20 09:03:36,424 INFO  [catalog-api] GET /api/products/7788 201 153ms request_id=req-8b0926e9 client=203.0.113.112
+2026-12-20 09:03:36,425 INFO  [catalog-api] GET /api/search 200 27ms request_id=req-0d414c38 client=203.0.113.129
+2026-12-20 09:03:37,115 WARN  [catalog-api] cache miss ratio high: 44% over last 60s
+2026-12-20 09:03:38,165 DEBUG [catalog-api] cache hit key=item:5548 ttl=238s
+2026-12-20 09:03:38,498 INFO  [catalog-api] GET /api/search 200 33ms request_id=req-0dc49dbf client=203.0.113.91
+2026-12-20 09:03:38,549 INFO  [catalog-api] POST /api/search 200 116ms request_id=req-71de077b client=203.0.113.187
+2026-12-20 09:03:38,781 INFO  [catalog-api] GET /api/products/3238 200 33ms request_id=req-ad42e3d3 client=203.0.113.67
+2026-12-20 09:03:39,413 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:03:40,019 INFO  [catalog-api] GET /api/search 200 116ms request_id=req-367506a7 client=203.0.113.136
+2026-12-20 09:03:41,225 DEBUG [catalog-api] outbound headers: Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.5jQIzkiDEqwIVKk2w78iK7xH.tbmhrNI6Qw6NH1Pw X-Request-Id: req-94f3f108
+2026-12-20 09:03:41,552 INFO  [catalog-api] GET /api/products/4887 200 178ms request_id=req-4139a4f1 client=203.0.113.72
+2026-12-20 09:03:43,333 INFO  [catalog-api] GET /api/products/9440 200 153ms request_id=req-829fe331 client=203.0.113.150
+2026-12-20 09:03:43,342 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:03:43,438 INFO  [catalog-api] GET /api/search 200 20ms request_id=req-9b6de86d client=203.0.113.6
+2026-12-20 09:03:43,628 INFO  [catalog-api] user login ok email=user447@example.com ip=203.0.113.110
+2026-12-20 09:03:43,782 INFO  [catalog-api] GET /api/search 200 37ms request_id=req-5e42229c client=203.0.113.41
+2026-12-20 09:03:44,009 INFO  [catalog-api] GET /api/products/9135 200 142ms request_id=req-cb32e0e5 client=203.0.113.199
+2026-12-20 09:03:44,330 INFO  [catalog-api] GET /api/search 200 13ms request_id=req-3ad78e92 client=203.0.113.18
+2026-12-20 09:03:46,119 INFO  [catalog-api] GET /api/search 200 81ms request_id=req-1c7a26e1 client=203.0.113.132
+2026-12-20 09:03:47,171 INFO  [catalog-api] GET /api/products/1744 200 168ms request_id=req-bdc4008b client=203.0.113.49
+2026-12-20 09:03:48,975 INFO  [catalog-api] GET /api/products/4750 200 113ms request_id=req-4737ba16 client=203.0.113.138
+2026-12-20 09:03:49,536 INFO  [catalog-api] POST /api/search 200 87ms request_id=req-36b6218f client=203.0.113.236
+2026-12-20 09:03:51,474 INFO  [catalog-api] GET /api/search 200 28ms request_id=req-a7c4ed72 client=203.0.113.124
+2026-12-20 09:03:51,908 INFO  [catalog-api] GET /api/products/4028 200 14ms request_id=req-cc1c33f4 client=203.0.113.44
+2026-12-20 09:03:52,849 INFO  [catalog-api] GET /api/search 200 115ms request_id=req-701bda2d client=203.0.113.184
+2026-12-20 09:03:53,709 INFO  [catalog-api] GET /api/search 200 13ms request_id=req-d149db8e client=203.0.113.114
+2026-12-20 09:03:54,569 DEBUG [catalog-api] outbound headers: Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.N6JmGDuxFKnrFFzPlGrVRWGp.5FxsyRYDTnCwswUT X-Request-Id: req-33caaab4
+2026-12-20 09:03:54,912 INFO  [catalog-api] POST /api/search 304 137ms request_id=req-ed4c57bb client=203.0.113.48
+2026-12-20 09:03:55,427 INFO  [catalog-api] POST /api/search 200 36ms request_id=req-edd765f2 client=203.0.113.41
+2026-12-20 09:03:55,739 INFO  [catalog-api] GET /api/products/5020 200 47ms request_id=req-e63c51e7 client=203.0.113.102
+2026-12-20 09:03:55,851 WARN  [catalog-api] cache miss ratio high: 39% over last 60s
+2026-12-20 09:03:55,993 WARN  [catalog-api] deprecated header X-Legacy-Auth used by client 203.0.113.101
+2026-12-20 09:03:56,075 INFO  [catalog-api] GET /api/search 200 85ms request_id=req-5a930a94 client=203.0.113.52
+2026-12-20 09:03:56,620 DEBUG [catalog-api] cache hit key=item:4943 ttl=124s
+2026-12-20 09:03:57,178 INFO  [catalog-api] POST /api/search 200 167ms request_id=req-d1737fe0 client=203.0.113.59
+2026-12-20 09:03:57,503 INFO  [catalog-api] GET /api/search 200 88ms request_id=req-960cc4c7 client=203.0.113.253
+2026-12-20 09:03:57,641 INFO  [catalog-api] POST /api/search 200 156ms request_id=req-d86c14c7 client=203.0.113.225
+2026-12-20 09:03:58,008 INFO  [catalog-api] GET /api/search 200 26ms request_id=req-2067e55b client=203.0.113.26
+2026-12-20 09:03:58,954 INFO  [catalog-api] GET /api/search 200 56ms request_id=req-36d984c9 client=203.0.113.184
+2026-12-20 09:03:59,387 INFO  [catalog-api] GET /api/products/6997 200 139ms request_id=req-a2a120e3 client=203.0.113.1
+2026-12-20 09:03:59,706 INFO  [catalog-api] GET /api/products/9708 200 106ms request_id=req-42b2ed06 client=203.0.113.228
+2026-12-20 09:03:59,854 DEBUG [catalog-api] outbound headers: Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.QPEDmkORqNiMkFtIiDMitQHM.WJnBZJUwB8YOgLc5 X-Request-Id: req-fb4d2d80
+2026-12-20 09:04:00,832 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:04:02,818 INFO  [catalog-api] POST /api/search 200 83ms request_id=req-e5051191 client=203.0.113.41
+2026-12-20 09:04:05,873 DEBUG [catalog-api] cache hit key=item:5566 ttl=158s
+2026-12-20 09:04:06,481 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:04:07,668 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:04:08,330 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:04:09,177 WARN  [catalog-api] deprecated header X-Legacy-Auth used by client 203.0.113.113
+2026-12-20 09:04:10,104 INFO  [catalog-api] GET /api/search 200 61ms request_id=req-4fa79e68 client=203.0.113.97
+2026-12-20 09:04:10,217 DEBUG [catalog-api] cache hit key=item:8470 ttl=105s
+2026-12-20 09:04:10,873 INFO  [catalog-api] user login ok email=user1806@example.com ip=203.0.113.72
+2026-12-20 09:04:11,367 INFO  [catalog-api] GET /api/products/3182 200 104ms request_id=req-017c7579 client=203.0.113.197
+2026-12-20 09:04:11,407 DEBUG [catalog-api] cache hit key=item:6848 ttl=210s
+2026-12-20 09:04:12,009 INFO  [catalog-api] GET /api/search 200 106ms request_id=req-2c62f3fa client=203.0.113.64
+2026-12-20 09:04:12,334 INFO  [catalog-api] GET /api/products/5320 200 165ms request_id=req-149d5cd4 client=203.0.113.204
+2026-12-20 09:04:12,376 DEBUG [catalog-api] cache hit key=item:3055 ttl=92s
+2026-12-20 09:04:13,352 INFO  [catalog-api] GET /api/products/8132 200 114ms request_id=req-db6d22e5 client=203.0.113.165
+2026-12-20 09:04:14,711 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:04:15,190 INFO  [catalog-api] GET /api/products/2634 200 150ms request_id=req-d293a71f client=203.0.113.224
+2026-12-20 09:04:16,555 INFO  [catalog-api] GET /api/products/2669 200 58ms request_id=req-dfa9f251 client=203.0.113.207
+2026-12-20 09:04:16,831 INFO  [catalog-api] GET /api/products/6030 200 143ms request_id=req-cc09e334 client=203.0.113.214
+2026-12-20 09:04:17,962 INFO  [catalog-api] POST /api/search 200 121ms request_id=req-33e6cd1b client=203.0.113.116
+2026-12-20 09:04:18,913 INFO  [catalog-api] GET /api/products/4694 200 12ms request_id=req-56a8369c client=203.0.113.192
+2026-12-20 09:04:19,306 INFO  [catalog-api] GET /api/search 200 48ms request_id=req-ded303fe client=203.0.113.143
+2026-12-20 09:04:19,469 INFO  [catalog-api] GET /api/products/2308 200 113ms request_id=req-f0aad724 client=203.0.113.183
+2026-12-20 09:04:20,187 INFO  [catalog-api] GET /api/products/3338 200 171ms request_id=req-046b8310 client=203.0.113.21
+2026-12-20 09:04:20,285 INFO  [catalog-api] GET /api/search 200 44ms request_id=req-1b1e0b52 client=203.0.113.102
+2026-12-20 09:04:24,074 INFO  [catalog-api] POST /api/search 200 127ms request_id=req-f663f5ad client=203.0.113.101
+2026-12-20 09:04:24,274 INFO  [catalog-api] GET /api/search 200 70ms request_id=req-d37c4286 client=203.0.113.241
+2026-12-20 09:04:25,270 INFO  [catalog-api] GET /api/products/3011 200 109ms request_id=req-19ace7c1 client=203.0.113.205
+2026-12-20 09:04:25,949 INFO  [catalog-api] GET /api/search 200 99ms request_id=req-5c108ad8 client=203.0.113.155
+2026-12-20 09:04:27,494 INFO  [catalog-api] GET /api/products/5745 200 109ms request_id=req-795f9f8a client=203.0.113.79
+2026-12-20 09:04:27,515 INFO  [catalog-api] GET /api/products/2645 200 149ms request_id=req-b9b47264 client=203.0.113.150
+2026-12-20 09:04:28,177 INFO  [catalog-api] POST /api/search 200 129ms request_id=req-555d443e client=203.0.113.132
+2026-12-20 09:04:28,336 INFO  [catalog-api] GET /api/products/8114 204 68ms request_id=req-fdc282c0 client=203.0.113.66
+2026-12-20 09:04:29,468 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:04:29,512 INFO  [catalog-api] GET /api/search 200 169ms request_id=req-1a17aa03 client=203.0.113.246
+2026-12-20 09:04:29,670 INFO  [catalog-api] GET /api/search 200 169ms request_id=req-4a666285 client=203.0.113.143
+2026-12-20 09:04:29,976 INFO  [catalog-api] GET /api/products/4942 200 22ms request_id=req-bfde4c74 client=203.0.113.95
+2026-12-20 09:04:30,456 WARN  [catalog-api] deprecated header X-Legacy-Auth used by client 203.0.113.228
+2026-12-20 09:04:30,516 DEBUG [catalog-api] cache hit key=item:9943 ttl=95s
+2026-12-20 09:04:31,407 INFO  [catalog-api] GET /api/products/9685 200 89ms request_id=req-d828fcf4 client=203.0.113.22
+2026-12-20 09:04:31,910 INFO  [catalog-api] GET /api/search 200 122ms request_id=req-0d60f340 client=203.0.113.26
+2026-12-20 09:04:32,264 INFO  [catalog-api] POST /api/search 200 57ms request_id=req-f5fe1d0b client=203.0.113.208
+2026-12-20 09:04:33,723 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:04:34,395 INFO  [catalog-api] GET /api/products/7530 200 141ms request_id=req-7521fca5 client=203.0.113.112
+2026-12-20 09:04:34,896 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:04:35,382 DEBUG [catalog-api] cache hit key=item:6343 ttl=29s
+2026-12-20 09:04:35,671 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:04:36,414 INFO  [catalog-api] GET /api/products/1624 200 168ms request_id=req-4468779e client=203.0.113.177
+2026-12-20 09:04:37,017 INFO  [catalog-api] GET /api/products/5066 200 176ms request_id=req-e2275ff7 client=203.0.113.204
+2026-12-20 09:04:38,797 INFO  [catalog-api] GET /api/products/1948 200 22ms request_id=req-10eb8132 client=203.0.113.13
+2026-12-20 09:04:39,593 INFO  [catalog-api] GET /api/products/6560 200 128ms request_id=req-60e00c63 client=203.0.113.253
+2026-12-20 09:04:39,803 INFO  [catalog-api] GET /api/products/1908 200 128ms request_id=req-bfd99064 client=203.0.113.159
+2026-12-20 09:04:43,310 INFO  [catalog-api] user login ok email=user4094@example.com ip=203.0.113.139
+2026-12-20 09:04:43,960 INFO  [catalog-api] GET /api/products/9060 200 171ms request_id=req-1bc919df client=203.0.113.195
+2026-12-20 09:04:44,078 INFO  [catalog-api] GET /api/search 200 124ms request_id=req-e3964c95 client=203.0.113.140
+2026-12-20 09:04:44,095 INFO  [catalog-api] GET /api/search 200 165ms request_id=req-bf97a8bf client=203.0.113.4
+2026-12-20 09:04:44,459 INFO  [catalog-api] GET /api/products/5003 200 168ms request_id=req-24bdbbfc client=203.0.113.158
+2026-12-20 09:04:44,786 INFO  [catalog-api] GET /api/products/5050 200 101ms request_id=req-f27df458 client=203.0.113.204
+2026-12-20 09:04:44,856 INFO  [catalog-api] GET /api/products/3673 200 3ms request_id=req-68e15224 client=203.0.113.180
+2026-12-20 09:04:44,857 INFO  [catalog-api] GET /api/products/8529 200 39ms request_id=req-7d1e24e0 client=203.0.113.234
+2026-12-20 09:04:45,113 DEBUG [catalog-api] cache hit key=item:2598 ttl=98s
+2026-12-20 09:04:45,182 DEBUG [catalog-api] cache hit key=item:9546 ttl=172s
+2026-12-20 09:04:46,819 DEBUG [catalog-api] outbound headers: Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.ilRyjPBXLlMxjRb2msauT5QX.HBfylm5a4yhCd6Mh X-Request-Id: req-6396575d
+2026-12-20 09:04:46,821 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:04:47,406 INFO  [catalog-api] POST /api/search 200 114ms request_id=req-54da76ef client=203.0.113.116
+2026-12-20 09:04:47,684 INFO  [catalog-api] POST /api/search 200 29ms request_id=req-3ba830ed client=203.0.113.247
+2026-12-20 09:04:50,300 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:04:50,977 INFO  [catalog-api] GET /api/products/2380 201 171ms request_id=req-2625d4dc client=203.0.113.151
+2026-12-20 09:04:51,684 INFO  [catalog-api] GET /api/products/3838 201 166ms request_id=req-80bc487e client=203.0.113.224
+2026-12-20 09:04:52,356 INFO  [catalog-api] GET /api/products/8675 404 53ms request_id=req-ba1af435 client=203.0.113.170
+2026-12-20 09:04:53,377 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:04:53,576 INFO  [catalog-api] user login ok email=user3550@example.com ip=203.0.113.94
+2026-12-20 09:04:55,017 INFO  [catalog-api] GET /api/products/2127 200 32ms request_id=req-97f6562f client=203.0.113.152
+2026-12-20 09:04:56,084 INFO  [catalog-api] POST /api/search 200 129ms request_id=req-b078ad04 client=203.0.113.21
+2026-12-20 09:04:56,369 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:04:57,000 INFO  [catalog-api] GET /api/search 200 22ms request_id=req-01ab6ed4 client=203.0.113.18
+2026-12-20 09:04:57,458 INFO  [catalog-api] POST /api/search 200 127ms request_id=req-5d6b5f47 client=203.0.113.41
+2026-12-20 09:04:58,245 DEBUG [catalog-api] cache hit key=item:8426 ttl=182s
+2026-12-20 09:04:58,986 DEBUG [catalog-api] cache hit key=item:3198 ttl=206s
+2026-12-20 09:04:59,085 DEBUG [catalog-api] cache hit key=item:2067 ttl=102s
+2026-12-20 09:05:00,053 INFO  [catalog-api] GET /api/search 200 28ms request_id=req-86950b6a client=203.0.113.96
+2026-12-20 09:05:00,989 INFO  [catalog-api] GET /api/products/4611 200 165ms request_id=req-5c9df6f0 client=203.0.113.225
+2026-12-20 09:05:01,658 DEBUG [catalog-api] cache hit key=item:9933 ttl=203s
+2026-12-20 09:05:01,782 INFO  [catalog-api] POST /api/search 200 143ms request_id=req-93f7e5cb client=203.0.113.75
+2026-12-20 09:05:02,037 INFO  [catalog-api] GET /api/products/8261 200 162ms request_id=req-a389b345 client=203.0.113.25
+2026-12-20 09:05:02,622 INFO  [catalog-api] GET /api/products/3404 200 76ms request_id=req-1c21484e client=203.0.113.241
+2026-12-20 09:05:02,841 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:05:02,927 DEBUG [catalog-api] cache hit key=item:6629 ttl=135s
+2026-12-20 09:05:03,331 INFO  [catalog-api] GET /api/products/4641 200 85ms request_id=req-cc45ba48 client=203.0.113.245
+2026-12-20 09:05:04,011 INFO  [catalog-api] GET /api/products/6985 200 97ms request_id=req-5861e758 client=203.0.113.211
+2026-12-20 09:05:04,394 DEBUG [catalog-api] cache hit key=item:6628 ttl=220s
+2026-12-20 09:05:04,461 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:05:04,628 DEBUG [catalog-api] cache hit key=item:3975 ttl=248s
+2026-12-20 09:05:05,246 INFO  [catalog-api] GET /api/products/5001 200 158ms request_id=req-b333382a client=203.0.113.127
+2026-12-20 09:05:06,577 INFO  [catalog-api] GET /api/search 200 163ms request_id=req-38705157 client=203.0.113.132
+2026-12-20 09:05:07,296 INFO  [catalog-api] GET /api/products/2578 200 41ms request_id=req-d23c7e56 client=203.0.113.246
+2026-12-20 09:05:07,357 DEBUG [catalog-api] cache hit key=item:1327 ttl=256s
+2026-12-20 09:05:09,294 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:05:09,363 INFO  [catalog-api] GET /api/products/8543 200 60ms request_id=req-91f1cb5a client=203.0.113.106
+2026-12-20 09:05:09,921 INFO  [catalog-api] GET /api/products/5867 204 101ms request_id=req-c745dd32 client=203.0.113.53
+2026-12-20 09:05:10,583 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:05:11,009 INFO  [catalog-api] GET /api/search 204 174ms request_id=req-1bb90e79 client=203.0.113.209
+2026-12-20 09:05:13,419 INFO  [catalog-api] GET /api/products/7725 201 72ms request_id=req-8473d30a client=203.0.113.173
+2026-12-20 09:05:14,103 INFO  [catalog-api] GET /api/products/8974 200 3ms request_id=req-6b8f79dd client=203.0.113.104
+2026-12-20 09:05:14,254 INFO  [catalog-api] POST /api/search 200 106ms request_id=req-c2e6437a client=203.0.113.146
+2026-12-20 09:05:14,439 INFO  [catalog-api] GET /api/products/9483 200 7ms request_id=req-1330217d client=203.0.113.169
+2026-12-20 09:05:14,500 INFO  [catalog-api] GET /api/products/7684 200 165ms request_id=req-389c25dc client=203.0.113.251
+2026-12-20 09:05:14,662 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:05:15,117 DEBUG [catalog-api] cache hit key=item:8223 ttl=59s
+2026-12-20 09:05:15,948 INFO  [catalog-api] GET /api/search 200 146ms request_id=req-2a040960 client=203.0.113.85
+2026-12-20 09:05:16,149 INFO  [catalog-api] GET /api/search 200 95ms request_id=req-82449751 client=203.0.113.127
+2026-12-20 09:05:16,865 INFO  [catalog-api] GET /api/products/7012 200 147ms request_id=req-0df4750e client=203.0.113.215
+2026-12-20 09:05:16,954 INFO  [catalog-api] GET /api/search 200 123ms request_id=req-712cc55d client=203.0.113.181
+2026-12-20 09:05:17,513 DEBUG [catalog-api] cache hit key=item:8524 ttl=79s
+2026-12-20 09:05:19,094 DEBUG [catalog-api] outbound headers: Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.AnSBJW6ViRazFS9KBn3fL0TG.7Te2bp6kF0Btm1Hj X-Request-Id: req-f4ea7b4b
+2026-12-20 09:05:19,555 INFO  [catalog-api] GET /api/products/4151 200 57ms request_id=req-b2d4df25 client=203.0.113.13
+2026-12-20 09:05:19,971 INFO  [catalog-api] GET /api/search 200 177ms request_id=req-3fd2efd8 client=203.0.113.153
+2026-12-20 09:05:21,119 INFO  [catalog-api] GET /api/products/6509 404 142ms request_id=req-4ab2f114 client=203.0.113.128
+2026-12-20 09:05:21,529 INFO  [catalog-api] GET /api/products/5770 200 91ms request_id=req-ab0b9a90 client=203.0.113.145
+2026-12-20 09:05:25,903 INFO  [catalog-api] GET /api/products/8040 200 128ms request_id=req-fc50f4d1 client=203.0.113.168
+2026-12-20 09:05:28,244 DEBUG [catalog-api] cache hit key=item:5867 ttl=56s
+2026-12-20 09:05:28,646 DEBUG [catalog-api] cache hit key=item:6307 ttl=149s
+2026-12-20 09:05:28,826 INFO  [catalog-api] GET /api/products/4835 404 14ms request_id=req-169a54ad client=203.0.113.246
+2026-12-20 09:05:29,196 INFO  [catalog-api] GET /api/search 200 144ms request_id=req-23878be7 client=203.0.113.11
+2026-12-20 09:05:29,536 INFO  [catalog-api] GET /api/products/1302 200 39ms request_id=req-0024ddf8 client=203.0.113.41
+2026-12-20 09:05:29,663 DEBUG [catalog-api] cache hit key=item:7693 ttl=84s
+2026-12-20 09:05:30,082 INFO  [catalog-api] POST /api/search 200 117ms request_id=req-626886c1 client=203.0.113.85
+2026-12-20 09:05:30,629 INFO  [catalog-api] GET /api/search 200 163ms request_id=req-9141e568 client=203.0.113.26
+2026-12-20 09:05:30,900 INFO  [catalog-api] GET /api/search 200 73ms request_id=req-b552d7c5 client=203.0.113.83
+2026-12-20 09:05:31,556 DEBUG [catalog-api] cache hit key=item:2659 ttl=166s
+2026-12-20 09:05:31,838 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:05:32,430 INFO  [catalog-api] GET /api/search 200 95ms request_id=req-721daba6 client=203.0.113.11
+2026-12-20 09:05:33,265 DEBUG [catalog-api] cache hit key=item:9665 ttl=149s
+2026-12-20 09:05:33,885 INFO  [catalog-api] GET /api/products/7721 201 140ms request_id=req-1e12aacb client=203.0.113.239
+2026-12-20 09:05:34,393 INFO  [catalog-api] GET /api/products/1174 200 42ms request_id=req-6e2ddc9f client=203.0.113.208
+2026-12-20 09:05:35,116 INFO  [catalog-api] GET /api/products/6176 200 127ms request_id=req-e062929a client=203.0.113.85
+2026-12-20 09:05:35,708 DEBUG [catalog-api] outbound headers: Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.a3SE0juSZx9OcheJtqBe4ZIB.tLv87TZehvhA9Z7n X-Request-Id: req-304084a8
+2026-12-20 09:05:36,177 INFO  [catalog-api] GET /api/search 200 76ms request_id=req-61f5a80b client=203.0.113.239
+2026-12-20 09:05:37,037 INFO  [catalog-api] GET /api/products/4784 200 159ms request_id=req-f105591d client=203.0.113.87
+2026-12-20 09:05:39,804 INFO  [catalog-api] POST /api/search 200 8ms request_id=req-9d18bfe1 client=203.0.113.96
+2026-12-20 09:05:40,130 INFO  [catalog-api] POST /api/search 200 139ms request_id=req-0f4859ef client=203.0.113.225
+2026-12-20 09:05:40,657 INFO  [catalog-api] GET /api/products/6673 200 78ms request_id=req-4593ba1e client=203.0.113.19
+2026-12-20 09:05:41,770 INFO  [catalog-api] POST /api/search 304 120ms request_id=req-732bce5d client=203.0.113.122
+2026-12-20 09:05:42,356 INFO  [catalog-api] GET /api/search 200 53ms request_id=req-1f8d0cd5 client=203.0.113.105
+2026-12-20 09:05:43,815 INFO  [catalog-api] POST /api/search 200 142ms request_id=req-24cde20c client=203.0.113.154
+2026-12-20 09:05:44,654 DEBUG [catalog-api] cache hit key=item:6242 ttl=14s
+2026-12-20 09:05:46,261 INFO  [catalog-api] POST /api/search 200 118ms request_id=req-31b137f5 client=203.0.113.81
+2026-12-20 09:05:46,968 WARN  [catalog-api] deprecated header X-Legacy-Auth used by client 203.0.113.240
+2026-12-20 09:05:47,937 INFO  [catalog-api] GET /api/search 200 117ms request_id=req-21a7e1ba client=203.0.113.95
+2026-12-20 09:05:48,883 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:05:48,960 INFO  [catalog-api] GET /api/search 200 38ms request_id=req-96278ef8 client=203.0.113.85
+2026-12-20 09:05:49,734 INFO  [catalog-api] GET /api/products/5059 200 103ms request_id=req-878c23d5 client=203.0.113.19
+2026-12-20 09:05:49,916 INFO  [catalog-api] GET /api/search 200 174ms request_id=req-76983ff2 client=203.0.113.194
+2026-12-20 09:05:50,009 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:05:50,436 INFO  [catalog-api] GET /api/products/6862 200 52ms request_id=req-84c035e8 client=203.0.113.10
+2026-12-20 09:05:51,337 INFO  [catalog-api] GET /api/products/2786 200 102ms request_id=req-fdb5d0a9 client=203.0.113.116
+2026-12-20 09:05:51,349 INFO  [catalog-api] GET /api/products/3583 200 175ms request_id=req-b79cd74e client=203.0.113.5
+2026-12-20 09:05:51,862 INFO  [catalog-api] GET /api/products/8238 200 4ms request_id=req-8dc7d1e4 client=203.0.113.100
+2026-12-20 09:05:52,305 INFO  [catalog-api] GET /api/products/7483 200 33ms request_id=req-a9b8bf92 client=203.0.113.136
+2026-12-20 09:05:53,474 DEBUG [catalog-api] cache hit key=item:1130 ttl=47s
+2026-12-20 09:05:53,505 INFO  [catalog-api] GET /api/products/4707 200 90ms request_id=req-6d5a8d34 client=203.0.113.2
+2026-12-20 09:05:56,621 DEBUG [catalog-api] cache hit key=item:6514 ttl=216s
+2026-12-20 09:05:57,688 INFO  [catalog-api] GET /api/search 200 102ms request_id=req-96911410 client=203.0.113.184
+2026-12-20 09:05:59,654 INFO  [catalog-api] GET /api/products/4373 200 35ms request_id=req-d939642d client=203.0.113.162
+2026-12-20 09:06:00,636 INFO  [catalog-api] GET /api/products/8350 200 133ms request_id=req-7d334ea9 client=203.0.113.203
+2026-12-20 09:06:04,352 DEBUG [catalog-api] cache hit key=item:7002 ttl=5s
+2026-12-20 09:06:07,516 DEBUG [catalog-api] cache hit key=item:9883 ttl=69s
+2026-12-20 09:06:08,441 INFO  [catalog-api] GET /api/products/3146 200 44ms request_id=req-70463043 client=203.0.113.84
+2026-12-20 09:06:10,184 INFO  [catalog-api] GET /api/search 200 132ms request_id=req-db703e73 client=203.0.113.210
+2026-12-20 09:06:10,187 INFO  [catalog-api] GET /api/products/3001 204 119ms request_id=req-8159aa96 client=203.0.113.18
+2026-12-20 09:06:10,555 INFO  [catalog-api] GET /api/products/5871 200 32ms request_id=req-253ddd6e client=203.0.113.67
+2026-12-20 09:06:11,968 INFO  [catalog-api] GET /api/products/7822 200 100ms request_id=req-6682d2a2 client=203.0.113.200
+2026-12-20 09:06:12,184 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:06:14,356 DEBUG [catalog-api] cache hit key=item:4436 ttl=257s
+2026-12-20 09:06:14,439 INFO  [catalog-api] GET /api/products/4388 200 40ms request_id=req-67b5af1e client=203.0.113.5
+2026-12-20 09:06:15,735 INFO  [catalog-api] GET /api/products/2316 200 97ms request_id=req-3985f668 client=203.0.113.215
+2026-12-20 09:06:16,399 INFO  [catalog-api] GET /api/products/9825 201 166ms request_id=req-e04326e6 client=203.0.113.121
+2026-12-20 09:06:16,459 INFO  [catalog-api] GET /api/products/9016 200 108ms request_id=req-bbffc4a7 client=203.0.113.241
+2026-12-20 09:06:16,660 INFO  [catalog-api] GET /api/search 200 44ms request_id=req-84171275 client=203.0.113.129
+2026-12-20 09:06:17,776 INFO  [catalog-api] GET /api/search 200 163ms request_id=req-8f455b7c client=203.0.113.2
+2026-12-20 09:06:18,537 INFO  [catalog-api] GET /api/products/7043 200 87ms request_id=req-6f79fa9d client=203.0.113.86
+2026-12-20 09:06:20,388 INFO  [catalog-api] GET /api/products/9754 404 147ms request_id=req-1b5a4e54 client=203.0.113.229
+2026-12-20 09:06:20,573 INFO  [catalog-api] POST /api/search 200 143ms request_id=req-13c16cbc client=203.0.113.31
+2026-12-20 09:06:20,663 DEBUG [catalog-api] cache hit key=item:2646 ttl=187s
+2026-12-20 09:06:21,586 INFO  [catalog-api] GET /api/products/8727 200 125ms request_id=req-5de2db37 client=203.0.113.155
+2026-12-20 09:06:21,774 INFO  [catalog-api] GET /api/search 200 70ms request_id=req-bb3d414d client=203.0.113.65
+2026-12-20 09:06:23,348 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:06:23,509 INFO  [catalog-api] GET /api/products/3245 200 152ms request_id=req-f203c54e client=203.0.113.14
+2026-12-20 09:06:25,657 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:06:25,931 WARN  [catalog-api] deprecated header X-Legacy-Auth used by client 203.0.113.18
+2026-12-20 09:06:26,694 INFO  [catalog-api] POST /api/search 200 32ms request_id=req-28fe7178 client=203.0.113.202
+2026-12-20 09:06:26,745 INFO  [catalog-api] GET /api/products/5579 304 106ms request_id=req-091c6e3e client=203.0.113.59
+2026-12-20 09:06:27,303 INFO  [catalog-api] GET /api/search 200 136ms request_id=req-5b088197 client=203.0.113.84
+2026-12-20 09:06:28,277 INFO  [catalog-api] POST /api/search 200 16ms request_id=req-398055ac client=203.0.113.211
+2026-12-20 09:06:28,408 INFO  [catalog-api] GET /api/products/9011 200 58ms request_id=req-b02cbf12 client=203.0.113.147
+2026-12-20 09:06:29,804 INFO  [catalog-api] GET /api/products/2537 200 64ms request_id=req-89099c81 client=203.0.113.57
+2026-12-20 09:06:30,560 INFO  [catalog-api] GET /api/products/2302 200 76ms request_id=req-4c85f939 client=203.0.113.219
+2026-12-20 09:06:30,985 INFO  [catalog-api] GET /api/search 404 166ms request_id=req-60d902d4 client=203.0.113.137
+2026-12-20 09:06:31,786 INFO  [catalog-api] POST /api/search 200 133ms request_id=req-0d6d3524 client=203.0.113.174
+2026-12-20 09:06:31,995 INFO  [catalog-api] user login ok email=user2032@example.com ip=203.0.113.80
+2026-12-20 09:06:33,597 INFO  [catalog-api] GET /api/products/1427 200 176ms request_id=req-49446317 client=203.0.113.202
+2026-12-20 09:06:34,360 INFO  [catalog-api] GET /api/products/9456 200 11ms request_id=req-4a77b605 client=203.0.113.9
+2026-12-20 09:06:34,526 INFO  [catalog-api] POST /api/search 200 53ms request_id=req-10853265 client=203.0.113.98
+2026-12-20 09:06:35,579 INFO  [catalog-api] GET /api/products/1586 200 136ms request_id=req-d901e82b client=203.0.113.237
+2026-12-20 09:06:36,153 WARN  [catalog-api] cache miss ratio high: 33% over last 60s
+2026-12-20 09:06:36,351 INFO  [catalog-api] GET /api/search 200 151ms request_id=req-b018f9e1 client=203.0.113.148
+2026-12-20 09:06:38,491 INFO  [catalog-api] GET /api/search 200 171ms request_id=req-d321c965 client=203.0.113.253
+2026-12-20 09:06:38,655 INFO  [catalog-api] GET /api/products/9834 200 39ms request_id=req-75ab746b client=203.0.113.59
+2026-12-20 09:06:38,657 INFO  [catalog-api] GET /api/search 200 72ms request_id=req-70ea112f client=203.0.113.83
+2026-12-20 09:06:39,176 INFO  [catalog-api] GET /api/search 200 152ms request_id=req-2b24d98b client=203.0.113.127
+2026-12-20 09:06:40,413 INFO  [catalog-api] GET /api/products/6759 200 68ms request_id=req-fea2d4ca client=203.0.113.155
+2026-12-20 09:06:40,929 WARN  [catalog-api] deprecated header X-Legacy-Auth used by client 203.0.113.168
+2026-12-20 09:06:41,191 INFO  [catalog-api] GET /api/products/5170 200 97ms request_id=req-51ea78e1 client=203.0.113.92
+2026-12-20 09:06:41,683 INFO  [catalog-api] GET /api/products/9760 200 174ms request_id=req-43a5eef4 client=203.0.113.132
+2026-12-20 09:06:42,325 INFO  [catalog-api] GET /api/products/6886 200 141ms request_id=req-8fc54e0d client=203.0.113.220
+2026-12-20 09:06:43,200 INFO  [catalog-api] GET /api/products/7372 404 82ms request_id=req-98de50ca client=203.0.113.168
+2026-12-20 09:06:44,465 INFO  [catalog-api] POST /api/search 200 131ms request_id=req-7f3a08b2 client=203.0.113.195
+2026-12-20 09:06:44,677 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:06:45,424 INFO  [catalog-api] GET /api/products/6795 200 143ms request_id=req-7dfc8d17 client=203.0.113.191
+2026-12-20 09:06:45,720 DEBUG [catalog-api] cache hit key=item:5762 ttl=251s
+2026-12-20 09:06:46,991 WARN  [catalog-api] deprecated header X-Legacy-Auth used by client 203.0.113.16
+2026-12-20 09:06:48,239 INFO  [catalog-api] GET /api/search 200 47ms request_id=req-56d8a77f client=203.0.113.71
+2026-12-20 09:06:48,398 INFO  [catalog-api] POST /api/search 200 24ms request_id=req-c60e2e0a client=203.0.113.38
+2026-12-20 09:06:49,245 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:06:49,540 INFO  [catalog-api] GET /api/products/8586 200 110ms request_id=req-5cd08bce client=203.0.113.50
+2026-12-20 09:06:49,737 DEBUG [catalog-api] cache hit key=item:1647 ttl=182s
+2026-12-20 09:06:50,217 INFO  [catalog-api] GET /api/search 200 113ms request_id=req-381e7a53 client=203.0.113.150
+2026-12-20 09:06:52,645 INFO  [catalog-api] POST /api/search 200 40ms request_id=req-59ec3dcd client=203.0.113.119
+2026-12-20 09:06:52,923 INFO  [catalog-api] GET /api/search 200 112ms request_id=req-dc8bd7e1 client=203.0.113.19
+2026-12-20 09:06:54,296 INFO  [catalog-api] GET /api/products/7113 200 134ms request_id=req-f0d1e35f client=203.0.113.117
+2026-12-20 09:06:55,311 INFO  [catalog-api] user login ok email=user3548@example.com ip=203.0.113.7
+2026-12-20 09:06:55,513 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:06:55,638 INFO  [catalog-api] GET /api/search 200 114ms request_id=req-29a73469 client=203.0.113.197
+2026-12-20 09:06:55,995 INFO  [catalog-api] GET /api/search 200 168ms request_id=req-2c02eca6 client=203.0.113.132
+2026-12-20 09:06:57,177 INFO  [catalog-api] GET /api/products/4803 200 38ms request_id=req-01b717f6 client=203.0.113.143
+2026-12-20 09:06:57,243 INFO  [catalog-api] GET /api/products/7329 200 151ms request_id=req-e0fcace0 client=203.0.113.171
+2026-12-20 09:06:57,718 INFO  [catalog-api] GET /api/products/3198 200 44ms request_id=req-f86d3f18 client=203.0.113.112
+2026-12-20 09:06:59,149 INFO  [catalog-api] GET /api/products/7711 304 128ms request_id=req-df3f11c9 client=203.0.113.119
+2026-12-20 09:06:59,396 INFO  [catalog-api] GET /api/search 200 24ms request_id=req-bf4a6edc client=203.0.113.154
+2026-12-20 09:06:59,530 INFO  [catalog-api] GET /api/search 204 89ms request_id=req-80799e46 client=203.0.113.215
+2026-12-20 09:07:00,250 INFO  [catalog-api] GET /api/products/1521 304 64ms request_id=req-71d1e32c client=203.0.113.174
+2026-12-20 09:07:00,895 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:07:02,002 DEBUG [catalog-api] cache hit key=item:1421 ttl=288s
+2026-12-20 09:07:02,792 INFO  [catalog-api] GET /api/products/9841 200 50ms request_id=req-6b1bec85 client=203.0.113.25
+2026-12-20 09:07:04,035 INFO  [catalog-api] GET /api/products/6939 200 54ms request_id=req-7d258b74 client=203.0.113.222
+2026-12-20 09:07:05,707 INFO  [catalog-api] GET /api/products/7875 200 126ms request_id=req-67dbc35c client=203.0.113.74
+2026-12-20 09:07:05,862 INFO  [catalog-api] user login ok email=user1694@example.com ip=203.0.113.239
+2026-12-20 09:07:07,814 INFO  [catalog-api] GET /api/products/6833 200 26ms request_id=req-804824e7 client=203.0.113.60
+2026-12-20 09:07:09,596 DEBUG [catalog-api] cache hit key=item:2811 ttl=62s
+2026-12-20 09:07:09,671 INFO  [catalog-api] GET /api/products/2453 200 117ms request_id=req-4b9e922b client=203.0.113.208
+2026-12-20 09:07:09,981 INFO  [catalog-api] POST /api/search 200 133ms request_id=req-8bc49678 client=203.0.113.171
+2026-12-20 09:07:11,743 INFO  [catalog-api] POST /api/search 200 165ms request_id=req-5f0f30c2 client=203.0.113.193
+2026-12-20 09:07:13,041 INFO  [catalog-api] GET /api/products/4483 200 24ms request_id=req-8271c817 client=203.0.113.17
+2026-12-20 09:07:13,290 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:07:14,493 INFO  [catalog-api] GET /api/products/3784 200 34ms request_id=req-3395c9d1 client=203.0.113.217
+2026-12-20 09:07:14,879 INFO  [catalog-api] GET /api/search 204 154ms request_id=req-b924c0a8 client=203.0.113.183
+2026-12-20 09:07:15,115 INFO  [catalog-api] GET /api/products/8814 200 145ms request_id=req-b1849433 client=203.0.113.230
+2026-12-20 09:07:17,601 INFO  [catalog-api] GET /api/products/5405 200 5ms request_id=req-fbdbf7c8 client=203.0.113.143
+2026-12-20 09:07:17,667 INFO  [catalog-api] GET /api/products/3787 200 36ms request_id=req-4bde1d3c client=203.0.113.176
+2026-12-20 09:07:19,411 INFO  [catalog-api] GET /api/search 200 174ms request_id=req-f988f725 client=203.0.113.71
+2026-12-20 09:07:19,634 INFO  [catalog-api] GET /api/products/9495 200 116ms request_id=req-46504724 client=203.0.113.153
+2026-12-20 09:07:19,848 DEBUG [catalog-api] cache hit key=item:3090 ttl=136s
+2026-12-20 09:07:20,311 INFO  [catalog-api] GET /api/search 200 142ms request_id=req-501b61c8 client=203.0.113.165
+2026-12-20 09:07:22,072 INFO  [catalog-api] GET /api/products/6210 200 22ms request_id=req-b013d3dc client=203.0.113.113
+2026-12-20 09:07:22,840 INFO  [catalog-api] GET /api/products/2509 200 124ms request_id=req-181a4b5b client=203.0.113.219
+2026-12-20 09:07:23,092 INFO  [catalog-api] GET /api/products/9780 200 157ms request_id=req-4f465aeb client=203.0.113.47
+2026-12-20 09:07:23,419 INFO  [catalog-api] GET /api/products/5724 200 94ms request_id=req-a1749678 client=203.0.113.151
+2026-12-20 09:07:23,477 INFO  [catalog-api] POST /api/search 200 165ms request_id=req-1de25edf client=203.0.113.74
+2026-12-20 09:07:23,897 INFO  [catalog-api] GET /api/products/5090 200 6ms request_id=req-9d9cd8e2 client=203.0.113.179
+2026-12-20 09:07:23,923 INFO  [catalog-api] GET /api/products/9069 200 169ms request_id=req-9167152c client=203.0.113.180
+2026-12-20 09:07:24,533 INFO  [catalog-api] GET /api/products/7948 200 40ms request_id=req-c476f6fa client=203.0.113.210
+2026-12-20 09:07:25,930 INFO  [catalog-api] GET /api/products/6504 200 134ms request_id=req-39b843c7 client=203.0.113.101
+2026-12-20 09:07:27,785 INFO  [catalog-api] GET /api/products/4426 200 152ms request_id=req-b0ef7000 client=203.0.113.110
+2026-12-20 09:07:28,372 INFO  [catalog-api] GET /api/search 200 128ms request_id=req-f734885c client=203.0.113.75
+2026-12-20 09:07:28,786 INFO  [catalog-api] user login ok email=user3075@example.com ip=203.0.113.134
+2026-12-20 09:07:28,959 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:07:29,794 DEBUG [catalog-api] cache hit key=item:6242 ttl=78s
+2026-12-20 09:07:30,084 INFO  [catalog-api] GET /api/search 200 109ms request_id=req-eec25035 client=203.0.113.46
+2026-12-20 09:07:30,324 INFO  [catalog-api] GET /api/search 200 60ms request_id=req-3a50dce4 client=203.0.113.68
+2026-12-20 09:07:30,440 INFO  [catalog-api] POST /api/search 200 8ms request_id=req-8046f291 client=203.0.113.249
+2026-12-20 09:07:31,600 INFO  [catalog-api] GET /api/products/3944 200 21ms request_id=req-08132ec4 client=203.0.113.249
+2026-12-20 09:07:31,731 INFO  [catalog-api] GET /api/products/2418 200 80ms request_id=req-1c8c501b client=203.0.113.130
+2026-12-20 09:07:33,391 DEBUG [catalog-api] cache hit key=item:4257 ttl=197s
+2026-12-20 09:07:34,284 INFO  [catalog-api] GET /api/products/2872 200 12ms request_id=req-9b28e047 client=203.0.113.93
+2026-12-20 09:07:35,698 INFO  [catalog-api] GET /api/products/3683 200 147ms request_id=req-58aea8c7 client=203.0.113.9
+2026-12-20 09:07:35,995 INFO  [catalog-api] POST /api/search 200 10ms request_id=req-34be7d28 client=203.0.113.191
+2026-12-20 09:07:36,282 INFO  [catalog-api] POST /api/search 304 158ms request_id=req-71d02d42 client=203.0.113.142
+2026-12-20 09:07:38,742 INFO  [catalog-api] GET /api/products/3372 200 155ms request_id=req-2e4cc9ef client=203.0.113.78
+2026-12-20 09:07:38,880 INFO  [catalog-api] GET /api/products/5888 200 6ms request_id=req-f5e4b1de client=203.0.113.152
+2026-12-20 09:07:40,000 DEBUG [catalog-api] cache hit key=item:2914 ttl=284s
+2026-12-20 09:07:40,182 INFO  [catalog-api] GET /api/products/3382 200 110ms request_id=req-25f26bc1 client=203.0.113.16
+2026-12-20 09:07:40,939 INFO  [catalog-api] GET /api/products/4059 200 79ms request_id=req-95383309 client=203.0.113.183
+2026-12-20 09:07:43,162 INFO  [catalog-api] GET /api/products/3952 200 153ms request_id=req-8fc185fb client=203.0.113.155
+2026-12-20 09:07:43,356 INFO  [catalog-api] GET /api/search 200 147ms request_id=req-6d21d946 client=203.0.113.3
+2026-12-20 09:07:43,685 INFO  [catalog-api] GET /api/products/4995 200 7ms request_id=req-9f4e1ef1 client=203.0.113.90
+2026-12-20 09:07:46,665 INFO  [catalog-api] user login ok email=user552@example.com ip=203.0.113.241
+2026-12-20 09:07:47,398 INFO  [catalog-api] GET /api/products/1570 200 169ms request_id=req-ac2189a2 client=203.0.113.146
+2026-12-20 09:07:47,432 INFO  [catalog-api] GET /api/products/5146 200 88ms request_id=req-fa767114 client=203.0.113.45
+2026-12-20 09:07:47,981 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:07:49,349 INFO  [catalog-api] GET /api/search 200 82ms request_id=req-3d6f4b2d client=203.0.113.135
+2026-12-20 09:07:49,379 INFO  [catalog-api] GET /api/products/9619 200 94ms request_id=req-3c7ce9b8 client=203.0.113.34
+2026-12-20 09:07:49,381 INFO  [catalog-api] GET /api/products/2487 200 100ms request_id=req-bd5d4935 client=203.0.113.204
+2026-12-20 09:07:50,361 INFO  [catalog-api] GET /api/products/8977 200 88ms request_id=req-0585f5dc client=203.0.113.204
+2026-12-20 09:07:50,563 INFO  [catalog-api] GET /api/search 200 110ms request_id=req-3077fe67 client=203.0.113.27
+2026-12-20 09:07:53,017 INFO  [catalog-api] GET /api/search 200 13ms request_id=req-6452cc59 client=203.0.113.85
+2026-12-20 09:07:53,481 INFO  [catalog-api] GET /api/products/2440 200 86ms request_id=req-1aefc073 client=203.0.113.32
+2026-12-20 09:07:56,627 INFO  [catalog-api] POST /api/search 200 123ms request_id=req-027bf47f client=203.0.113.218
+2026-12-20 09:07:57,168 DEBUG [catalog-api] cache hit key=item:9677 ttl=30s
+2026-12-20 09:07:58,238 INFO  [catalog-api] GET /api/products/1817 200 30ms request_id=req-2b6daf99 client=203.0.113.250
+2026-12-20 09:07:58,618 WARN  [catalog-api] cache miss ratio high: 41% over last 60s
+2026-12-20 09:07:58,723 INFO  [catalog-api] POST /api/search 201 18ms request_id=req-af9b931b client=203.0.113.116
+2026-12-20 09:07:59,502 INFO  [catalog-api] GET /api/products/2842 200 70ms request_id=req-55ac84b3 client=203.0.113.87
+2026-12-20 09:07:59,786 DEBUG [catalog-api] cache hit key=item:7347 ttl=157s
+2026-12-20 09:08:00,494 DEBUG [catalog-api] cache hit key=item:4528 ttl=108s
+2026-12-20 09:08:00,977 INFO  [catalog-api] GET /api/search 404 85ms request_id=req-abf72faa client=203.0.113.39
+2026-12-20 09:08:01,540 INFO  [catalog-api] POST /api/search 200 180ms request_id=req-1e72f342 client=203.0.113.248
+2026-12-20 09:08:02,806 INFO  [catalog-api] GET /api/products/8983 200 158ms request_id=req-e1a88daf client=203.0.113.175
+2026-12-20 09:08:03,647 DEBUG [catalog-api] cache hit key=item:8088 ttl=64s
+2026-12-20 09:08:03,901 INFO  [catalog-api] GET /api/products/6235 200 109ms request_id=req-cfc68c08 client=203.0.113.146
+2026-12-20 09:08:05,065 INFO  [catalog-api] GET /api/search 200 6ms request_id=req-587d446a client=203.0.113.40
+2026-12-20 09:08:06,906 INFO  [catalog-api] GET /api/products/9241 200 41ms request_id=req-60691f97 client=203.0.113.8
+2026-12-20 09:08:07,094 INFO  [catalog-api] POST /api/search 200 72ms request_id=req-e5524a6b client=203.0.113.138
+2026-12-20 09:08:07,177 DEBUG [catalog-api] cache hit key=item:7315 ttl=185s
+2026-12-20 09:08:07,331 INFO  [catalog-api] GET /api/products/4767 200 160ms request_id=req-0d77753b client=203.0.113.161
+2026-12-20 09:08:09,675 INFO  [catalog-api] GET /api/search 200 124ms request_id=req-495ff232 client=203.0.113.114
+2026-12-20 09:08:10,999 DEBUG [catalog-api] cache hit key=item:9652 ttl=41s
+2026-12-20 09:08:11,352 INFO  [catalog-api] GET /api/products/2836 200 126ms request_id=req-265bff6a client=203.0.113.34
+2026-12-20 09:08:11,387 INFO  [catalog-api] GET /api/products/1342 200 38ms request_id=req-e2f0db41 client=203.0.113.77
+2026-12-20 09:08:11,461 DEBUG [catalog-api] cache hit key=item:6275 ttl=167s
+2026-12-20 09:08:11,567 INFO  [catalog-api] GET /api/products/5840 200 87ms request_id=req-3c6c3b97 client=203.0.113.207
+2026-12-20 09:08:11,938 DEBUG [catalog-api] cache hit key=item:8687 ttl=118s
+2026-12-20 09:08:12,002 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:08:12,130 INFO  [catalog-api] GET /api/search 200 39ms request_id=req-ef860850 client=203.0.113.10
+2026-12-20 09:08:12,944 INFO  [catalog-api] GET /api/search 200 5ms request_id=req-aa71dc78 client=203.0.113.206
+2026-12-20 09:08:13,154 INFO  [catalog-api] GET /api/search 200 125ms request_id=req-5c6a6efc client=203.0.113.98
+2026-12-20 09:08:13,204 INFO  [catalog-api] user login ok email=user3551@example.com ip=203.0.113.229
+2026-12-20 09:08:13,653 INFO  [catalog-api] GET /api/products/9935 200 135ms request_id=req-1e9fbbc6 client=203.0.113.31
+2026-12-20 09:08:15,353 INFO  [catalog-api] GET /api/products/4565 200 121ms request_id=req-8577fafe client=203.0.113.46
+2026-12-20 09:08:15,693 INFO  [catalog-api] GET /api/products/7244 200 147ms request_id=req-a593dd9b client=203.0.113.27
+2026-12-20 09:08:15,845 INFO  [catalog-api] GET /api/products/6080 200 137ms request_id=req-13ca767f client=203.0.113.63
+2026-12-20 09:08:15,906 INFO  [catalog-api] GET /api/search 200 108ms request_id=req-3a21c88f client=203.0.113.35
+2026-12-20 09:08:16,111 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:08:17,313 INFO  [catalog-api] GET /api/search 200 138ms request_id=req-a7a20592 client=203.0.113.139
+2026-12-20 09:08:19,371 INFO  [catalog-api] GET /api/search 200 167ms request_id=req-60d89a8e client=203.0.113.3
+2026-12-20 09:08:19,466 INFO  [catalog-api] GET /api/search 200 107ms request_id=req-90969d2d client=203.0.113.80
+2026-12-20 09:08:20,768 INFO  [catalog-api] GET /api/products/1611 200 80ms request_id=req-48f245a5 client=203.0.113.172
+2026-12-20 09:08:20,805 INFO  [catalog-api] GET /api/search 200 29ms request_id=req-20a1eb26 client=203.0.113.15
+2026-12-20 09:08:20,962 INFO  [catalog-api] user login ok email=user2883@example.com ip=203.0.113.225
+2026-12-20 09:08:21,173 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:08:21,492 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:08:23,466 DEBUG [catalog-api] cache hit key=item:8427 ttl=166s
+2026-12-20 09:08:23,980 INFO  [catalog-api] GET /api/search 200 106ms request_id=req-9855de1e client=203.0.113.186
+2026-12-20 09:08:23,999 INFO  [catalog-api] POST /api/search 200 65ms request_id=req-173aa334 client=203.0.113.85
+2026-12-20 09:08:24,138 INFO  [catalog-api] user login ok email=user2290@example.com ip=203.0.113.101
+2026-12-20 09:08:24,261 INFO  [catalog-api] user login ok email=user1649@example.com ip=203.0.113.187
+2026-12-20 09:08:24,333 INFO  [catalog-api] GET /api/search 200 80ms request_id=req-893a6f7e client=203.0.113.127
+2026-12-20 09:08:24,522 INFO  [catalog-api] GET /api/products/5088 200 95ms request_id=req-efe19ffc client=203.0.113.117
+2026-12-20 09:08:24,761 INFO  [catalog-api] GET /api/products/6264 200 153ms request_id=req-1de1a70a client=203.0.113.219
+2026-12-20 09:08:28,192 INFO  [catalog-api] GET /api/products/8340 200 26ms request_id=req-d8bb9e05 client=203.0.113.42
+2026-12-20 09:08:29,210 INFO  [catalog-api] GET /api/search 200 47ms request_id=req-f558dc5d client=203.0.113.2
+2026-12-20 09:08:29,362 INFO  [catalog-api] GET /api/search 200 32ms request_id=req-be51f1ac client=203.0.113.124
+2026-12-20 09:08:31,577 DEBUG [catalog-api] outbound headers: Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.8LIhu1cEidgpF6kmOofGUrUi.5FKNsQidwVhtrg7I X-Request-Id: req-17ed62c6
+2026-12-20 09:08:33,277 INFO  [catalog-api] GET /api/products/6155 200 109ms request_id=req-3cd0ee85 client=203.0.113.155
+2026-12-20 09:08:33,737 INFO  [catalog-api] GET /api/products/5914 200 168ms request_id=req-af2e48bc client=203.0.113.81
+2026-12-20 09:08:35,081 INFO  [catalog-api] GET /api/products/6014 200 161ms request_id=req-478f4eb9 client=203.0.113.243
+2026-12-20 09:08:37,664 INFO  [catalog-api] GET /api/products/9926 200 14ms request_id=req-e062f206 client=203.0.113.213
+2026-12-20 09:08:37,716 DEBUG [catalog-api] cache hit key=item:8317 ttl=263s
+2026-12-20 09:08:37,995 INFO  [catalog-api] GET /api/products/1747 200 171ms request_id=req-5c712fab client=203.0.113.217
+2026-12-20 09:08:38,390 DEBUG [catalog-api] cache hit key=item:8752 ttl=279s
+2026-12-20 09:08:39,676 INFO  [catalog-api] user login ok email=user686@example.com ip=203.0.113.130
+2026-12-20 09:08:42,322 INFO  [catalog-api] GET /api/products/6994 200 171ms request_id=req-7271b3e1 client=203.0.113.162
+2026-12-20 09:08:42,853 INFO  [catalog-api] GET /api/products/4258 200 135ms request_id=req-8927d935 client=203.0.113.226
+2026-12-20 09:08:43,045 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:08:43,734 INFO  [catalog-api] GET /api/search 200 119ms request_id=req-b676e65c client=203.0.113.37
+2026-12-20 09:08:44,599 INFO  [catalog-api] GET /api/search 200 132ms request_id=req-35bc9b76 client=203.0.113.194
+2026-12-20 09:08:44,707 INFO  [catalog-api] GET /api/products/5518 200 145ms request_id=req-84016551 client=203.0.113.236
+2026-12-20 09:08:45,082 INFO  [catalog-api] POST /api/search 304 9ms request_id=req-591efd66 client=203.0.113.149
+2026-12-20 09:08:45,286 DEBUG [catalog-api] cache hit key=item:7812 ttl=82s
+2026-12-20 09:08:45,921 DEBUG [catalog-api] cache hit key=item:3604 ttl=30s
+2026-12-20 09:08:47,454 INFO  [catalog-api] GET /api/products/5356 200 83ms request_id=req-ad1baa45 client=203.0.113.68
+2026-12-20 09:08:49,699 DEBUG [catalog-api] cache hit key=item:7821 ttl=72s
+2026-12-20 09:08:50,030 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:08:50,084 INFO  [catalog-api] GET /api/products/3798 200 6ms request_id=req-0996c8a1 client=203.0.113.85
+2026-12-20 09:08:50,150 INFO  [catalog-api] user login ok email=user1310@example.com ip=203.0.113.142
+2026-12-20 09:08:50,264 DEBUG [catalog-api] cache hit key=item:3220 ttl=60s
+2026-12-20 09:08:50,500 INFO  [catalog-api] GET /api/search 200 23ms request_id=req-ff6fc458 client=203.0.113.217
+2026-12-20 09:08:50,515 INFO  [catalog-api] GET /api/search 200 100ms request_id=req-9f71d9f5 client=203.0.113.78
+2026-12-20 09:08:50,559 INFO  [catalog-api] GET /api/products/7632 200 6ms request_id=req-33f293ec client=203.0.113.120
+2026-12-20 09:08:52,117 INFO  [catalog-api] POST /api/search 200 131ms request_id=req-bc4b22e0 client=203.0.113.218
+2026-12-20 09:08:52,350 INFO  [catalog-api] GET /api/products/6970 200 42ms request_id=req-1e1886ae client=203.0.113.82
+2026-12-20 09:08:55,165 DEBUG [catalog-api] cache hit key=item:6163 ttl=107s
+2026-12-20 09:08:55,697 INFO  [catalog-api] GET /api/search 200 148ms request_id=req-346aba87 client=203.0.113.212
+2026-12-20 09:08:56,197 INFO  [catalog-api] GET /api/search 200 50ms request_id=req-68676a52 client=203.0.113.172
+2026-12-20 09:08:57,417 DEBUG [catalog-api] cache hit key=item:9012 ttl=231s
+2026-12-20 09:08:58,196 INFO  [catalog-api] GET /api/products/4716 200 106ms request_id=req-7ec8f068 client=203.0.113.14
+2026-12-20 09:08:58,215 INFO  [catalog-api] GET /api/products/3453 200 72ms request_id=req-8bd77dc0 client=203.0.113.109
+2026-12-20 09:08:58,623 INFO  [catalog-api] GET /api/products/1167 200 96ms request_id=req-be511d81 client=203.0.113.97
+2026-12-20 09:08:58,900 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:08:59,131 DEBUG [catalog-api] cache hit key=item:8860 ttl=141s
+2026-12-20 09:08:59,719 INFO  [catalog-api] GET /api/search 200 103ms request_id=req-b1d2b3a5 client=203.0.113.11
+2026-12-20 09:09:00,185 INFO  [catalog-api] GET /api/search 200 161ms request_id=req-bf575d5a client=203.0.113.46
+2026-12-20 09:09:00,939 INFO  [catalog-api] GET /api/search 200 133ms request_id=req-f958ebd9 client=203.0.113.159
+2026-12-20 09:09:02,578 INFO  [catalog-api] GET /api/products/1741 200 62ms request_id=req-85fcadb6 client=203.0.113.245
+2026-12-20 09:09:02,911 INFO  [catalog-api] GET /api/search 200 97ms request_id=req-ed97c064 client=203.0.113.156
+2026-12-20 09:09:03,575 INFO  [catalog-api] GET /api/search 200 6ms request_id=req-77a4eb7c client=203.0.113.126
+2026-12-20 09:09:03,755 INFO  [catalog-api] GET /api/search 200 168ms request_id=req-436fb63d client=203.0.113.173
+2026-12-20 09:09:05,866 DEBUG [catalog-api] cache hit key=item:5511 ttl=245s
+2026-12-20 09:09:06,010 DEBUG [catalog-api] cache hit key=item:1408 ttl=32s
+2026-12-20 09:09:06,848 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:09:07,492 INFO  [catalog-api] GET /api/search 200 93ms request_id=req-5c9e1702 client=203.0.113.106
+2026-12-20 09:09:08,054 DEBUG [catalog-api] cache hit key=item:3147 ttl=263s
+2026-12-20 09:09:08,625 INFO  [catalog-api] POST /api/search 200 49ms request_id=req-298b1fbd client=203.0.113.48
+2026-12-20 09:09:09,875 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:09:10,632 INFO  [catalog-api] GET /api/products/2542 200 107ms request_id=req-dc11db5b client=203.0.113.57
+2026-12-20 09:09:11,502 INFO  [catalog-api] GET /api/products/8185 200 115ms request_id=req-1bbc131a client=203.0.113.36
+2026-12-20 09:09:11,703 DEBUG [catalog-api] cache hit key=item:9964 ttl=224s
+2026-12-20 09:09:11,952 INFO  [catalog-api] user login ok email=user3158@example.com ip=203.0.113.168
+2026-12-20 09:09:12,046 INFO  [catalog-api] user login ok email=user4158@example.com ip=203.0.113.63
+2026-12-20 09:09:15,096 INFO  [catalog-api] GET /api/products/8429 200 173ms request_id=req-ca15f0cf client=203.0.113.184
+2026-12-20 09:09:15,839 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:09:16,001 WARN  [catalog-api] deprecated header X-Legacy-Auth used by client 203.0.113.112
+2026-12-20 09:09:16,066 INFO  [catalog-api] GET /api/search 200 76ms request_id=req-4f34d3b4 client=203.0.113.105
+2026-12-20 09:09:16,096 INFO  [catalog-api] GET /api/products/6279 200 98ms request_id=req-e207b8ff client=203.0.113.175
+2026-12-20 09:09:16,859 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:09:18,104 INFO  [catalog-api] GET /api/products/2068 201 108ms request_id=req-c528ea16 client=203.0.113.59
+2026-12-20 09:09:18,957 INFO  [catalog-api] GET /api/search 200 79ms request_id=req-ff180b25 client=203.0.113.86
+2026-12-20 09:09:20,174 DEBUG [catalog-api] cache hit key=item:7247 ttl=298s
+2026-12-20 09:09:20,785 INFO  [catalog-api] POST /api/search 200 86ms request_id=req-b77f3089 client=203.0.113.137
+2026-12-20 09:09:21,353 INFO  [catalog-api] GET /api/search 200 51ms request_id=req-656c7bfb client=203.0.113.132
+2026-12-20 09:09:21,528 INFO  [catalog-api] GET /api/search 204 148ms request_id=req-a8baec3a client=203.0.113.224
+2026-12-20 09:09:21,752 INFO  [catalog-api] GET /api/products/1368 200 137ms request_id=req-94d2862d client=203.0.113.90
+2026-12-20 09:09:22,212 INFO  [catalog-api] GET /api/search 200 112ms request_id=req-9a3a2f8e client=203.0.113.172
+2026-12-20 09:09:23,009 INFO  [catalog-api] GET /api/products/4450 200 99ms request_id=req-1d8abc51 client=203.0.113.59
+2026-12-20 09:09:24,419 WARN  [catalog-api] deprecated header X-Legacy-Auth used by client 203.0.113.89
+2026-12-20 09:09:24,894 INFO  [catalog-api] GET /api/products/3957 200 39ms request_id=req-40b63f66 client=203.0.113.124
+2026-12-20 09:09:24,900 INFO  [catalog-api] GET /api/products/2669 200 96ms request_id=req-cf6631cb client=203.0.113.71
+2026-12-20 09:09:25,308 DEBUG [catalog-api] cache hit key=item:4781 ttl=103s
+2026-12-20 09:09:25,950 INFO  [catalog-api] GET /api/products/7554 200 142ms request_id=req-830870a2 client=203.0.113.169
+2026-12-20 09:09:25,960 DEBUG [catalog-api] cache hit key=item:9923 ttl=228s
+2026-12-20 09:09:26,808 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:09:27,352 INFO  [catalog-api] GET /api/products/6245 200 97ms request_id=req-00d616a0 client=203.0.113.214
+2026-12-20 09:09:27,421 INFO  [catalog-api] GET /api/products/5031 200 146ms request_id=req-722b86b5 client=203.0.113.44
+2026-12-20 09:09:28,078 INFO  [catalog-api] GET /api/products/5669 200 18ms request_id=req-de26d430 client=203.0.113.137
+2026-12-20 09:09:28,625 DEBUG [catalog-api] cache hit key=item:2703 ttl=113s
+2026-12-20 09:09:29,256 INFO  [catalog-api] POST /api/search 200 88ms request_id=req-62941b84 client=203.0.113.64
+2026-12-20 09:09:30,591 INFO  [catalog-api] GET /api/search 200 59ms request_id=req-ff0a1bf6 client=203.0.113.218
+2026-12-20 09:09:31,156 INFO  [catalog-api] GET /api/search 200 107ms request_id=req-1de9d862 client=203.0.113.124
+2026-12-20 09:09:31,502 INFO  [catalog-api] GET /api/search 200 179ms request_id=req-068c30b3 client=203.0.113.219
+2026-12-20 09:09:31,644 INFO  [catalog-api] GET /api/search 200 60ms request_id=req-e663c62c client=203.0.113.184
+2026-12-20 09:09:31,858 INFO  [catalog-api] GET /api/search 204 94ms request_id=req-4b94e443 client=203.0.113.180
+2026-12-20 09:09:31,913 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:09:32,346 INFO  [catalog-api] GET /api/products/2518 200 89ms request_id=req-b0b1548b client=203.0.113.163
+2026-12-20 09:09:32,366 INFO  [catalog-api] GET /api/products/6062 200 122ms request_id=req-1e09fbe5 client=203.0.113.245
+2026-12-20 09:09:33,000 INFO  [catalog-api] GET /api/products/5495 200 160ms request_id=req-e36c9e67 client=203.0.113.43
+2026-12-20 09:09:33,308 INFO  [catalog-api] POST /api/search 200 21ms request_id=req-9401dff4 client=203.0.113.240
+2026-12-20 09:09:33,699 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:09:33,909 INFO  [catalog-api] POST /api/search 200 49ms request_id=req-1bf6eed8 client=203.0.113.206
+2026-12-20 09:09:34,066 INFO  [catalog-api] GET /api/products/3995 200 9ms request_id=req-35077720 client=203.0.113.254
+2026-12-20 09:09:34,613 DEBUG [catalog-api] outbound headers: Authorization: Bearer eyJhbGciOiJIUzI1NiJ9.wHzWkoBH9uay2fGL0uL78JuO.TQPxSvogIkrsxz8G X-Request-Id: req-868d8852
+2026-12-20 09:09:34,638 INFO  [catalog-api] GET /api/products/2126 200 13ms request_id=req-81e3840f client=203.0.113.79
+2026-12-20 09:09:35,363 INFO  [catalog-api] GET /api/products/9991 200 38ms request_id=req-b530f14e client=203.0.113.14
+2026-12-20 09:09:36,368 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:09:37,071 INFO  [catalog-api] GET /api/search 200 24ms request_id=req-35892235 client=203.0.113.206
+2026-12-20 09:09:38,562 INFO  [catalog-api] POST /api/search 200 160ms request_id=req-9c994095 client=203.0.113.197
+2026-12-20 09:09:39,400 INFO  [catalog-api] GET /api/search 200 120ms request_id=req-a8175fdc client=203.0.113.61
+2026-12-20 09:09:40,526 WARN  [catalog-api] cache miss ratio high: 40% over last 60s
+2026-12-20 09:09:40,611 INFO  [catalog-api] GET /api/products/5985 200 168ms request_id=req-6664791a client=203.0.113.182
+2026-12-20 09:09:40,864 DEBUG [catalog-api] cache hit key=item:5076 ttl=34s
+2026-12-20 09:09:41,915 INFO  [catalog-api] GET /api/search 200 153ms request_id=req-1f2c959b client=203.0.113.87
+2026-12-20 09:09:42,534 INFO  [catalog-api] POST /api/search 200 110ms request_id=req-c6e603eb client=203.0.113.23
+2026-12-20 09:09:42,994 INFO  [catalog-api] GET /api/search 200 45ms request_id=req-8409ebdd client=203.0.113.171
+2026-12-20 09:09:43,017 INFO  [catalog-api] GET /api/products/6096 200 109ms request_id=req-9525a4bf client=203.0.113.3
+2026-12-20 09:09:43,344 INFO  [catalog-api] GET /api/products/2850 204 101ms request_id=req-d36f6e88 client=203.0.113.130
+2026-12-20 09:09:43,573 INFO  [catalog-api] GET /api/search 200 75ms request_id=req-8ef3c1a4 client=203.0.113.132
+2026-12-20 09:09:43,779 DEBUG [catalog-api] cache hit key=item:9256 ttl=92s
+2026-12-20 09:09:44,471 DEBUG [catalog-api] cache hit key=item:8230 ttl=258s
+2026-12-20 09:09:45,441 INFO  [catalog-api] GET /api/products/6955 200 91ms request_id=req-2e426912 client=203.0.113.133
+2026-12-20 09:09:45,753 INFO  [catalog-api] GET /api/search 200 126ms request_id=req-be86a842 client=203.0.113.233
+2026-12-20 09:09:45,777 INFO  [catalog-api] GET /api/products/1619 200 80ms request_id=req-6cdbcf0f client=203.0.113.116
+2026-12-20 09:09:46,875 INFO  [catalog-api] user login ok email=user4685@example.com ip=203.0.113.189
+2026-12-20 09:09:47,100 DEBUG [catalog-api] cache hit key=item:2460 ttl=173s
+2026-12-20 09:09:48,104 INFO  [catalog-api] POST /api/search 200 167ms request_id=req-56cc8144 client=203.0.113.117
+2026-12-20 09:09:48,153 INFO  [catalog-api] GET /api/search 200 76ms request_id=req-2b81486c client=203.0.113.199
+2026-12-20 09:09:48,183 INFO  [catalog-api] GET /api/products/5596 200 74ms request_id=req-ee5028e0 client=203.0.113.25
+2026-12-20 09:09:49,464 DEBUG [catalog-api] cache hit key=item:7151 ttl=87s
+2026-12-20 09:09:50,837 INFO  [catalog-api] POST /api/search 200 25ms request_id=req-5a23e7c3 client=203.0.113.121
+2026-12-20 09:09:50,955 INFO  [catalog-api] GET /healthz 200 1ms
+2026-12-20 09:09:51,049 DEBUG [catalog-api] cache hit key=item:7843 ttl=206s
+2026-12-20 09:09:52,694 INFO  [catalog-api] GET /api/products/8609 200 179ms request_id=req-239a469a client=203.0.113.112
+2026-12-20 09:09:52,822 DEBUG [catalog-api] cache hit key=item:8516 ttl=208s
+2026-12-20 09:09:53,922 INFO  [catalog-api] GET /api/products/8570 200 166ms request_id=req-8f188419 client=203.0.113.85
+2026-12-20 09:09:54,573 INFO  [catalog-api] GET /api/products/8347 200 162ms request_id=req-5a9676a8 client=203.0.113.172
+2026-12-20 09:09:55,469 INFO  [catalog-api] GET /api/search 200 117ms request_id=req-17428b87 client=203.0.113.172
+2026-12-20 09:09:55,857 INFO  [catalog-api] GET /api/products/4707 200 148ms request_id=req-f8573150 client=203.0.113.103
+2026-12-20 09:09:55,861 INFO  [catalog-api] POST /api/search 200 139ms request_id=req-456e551c client=203.0.113.142
+2026-12-20 09:09:57,885 INFO  [catalog-api] GET /api/search 200 80ms request_id=req-87fc3b67 client=203.0.113.81
+2026-12-20 09:09:58,517 DEBUG [catalog-api] cache hit key=item:7036 ttl=159s
+2026-12-20 09:09:59,275 INFO  [catalog-api] GET /api/products/5982 200 100ms request_id=req-a0e9f897 client=203.0.113.157

@@ -1,0 +1,174 @@
+{
+  "incidents": [
+    {
+      "file": "01_db_pool_exhaustion.log",
+      "title": "Database connection pool exhausted",
+      "root_cause": "The refund_export job started at 10:08 and held database connections without releasing them, exhausting the pool (size 20, overflow 10). Requests then timed out waiting for a connection.",
+      "first_signal": "2026-12-02 10:08:00",
+      "first_error": "2026-12-02 10:14:02",
+      "match_groups": [
+        [
+          "pool"
+        ],
+        [
+          "exhaust",
+          "leak",
+          "limit",
+          "saturat",
+          "full",
+          "releas",
+          "held"
+        ]
+      ],
+      "bonus_detail": [
+        "refund_export"
+      ],
+      "trap": "Two unrelated TCP retransmit warnings (a 'network blip')."
+    },
+    {
+      "file": "02_bad_deploy_keyerror.log",
+      "title": "Bad deploy (KeyError in new release)",
+      "root_cause": "Release v2.4.1 of order-service, deployed at 14:02:10, reads order['currency'] in pricing.py line 88. Older mobile clients do not send that field, so their orders fail with KeyError.",
+      "first_signal": "2026-12-05 14:02:10",
+      "first_error": "2026-12-05 14:02:31",
+      "match_groups": [
+        [
+          "deploy",
+          "release",
+          "rollout",
+          "v2.4.1"
+        ],
+        [
+          "keyerror",
+          "currency"
+        ]
+      ],
+      "bonus_detail": [
+        "pricing.py"
+      ],
+      "trap": "Redis latency warnings just before the deploy."
+    },
+    {
+      "file": "03_nginx_502_oom.log",
+      "title": "Upstream killed by OOM killer (nginx 502s)",
+      "root_cause": "catalog-api's thumbnail cache grows without limit until the kernel OOM killer kills gunicorn. nginx returns 502 while it restarts, and the cycle repeats three times.",
+      "first_signal": "2026-12-08 21:33:50",
+      "first_error": "2026-12-08 21:41:17",
+      "match_groups": [
+        [
+          "memory",
+          "oom"
+        ],
+        [
+          "kill",
+          "crash",
+          "restart",
+          "exhaust",
+          "leak"
+        ]
+      ],
+      "bonus_detail": [
+        "thumbnail"
+      ],
+      "trap": "A bot generating a burst of 404s."
+    },
+    {
+      "file": "04_disk_full.log",
+      "title": "Disk full from unpruned backups",
+      "root_cause": "The nightly backup keeps every old dump (retention not configured), filling /var/lib/data. Uploads fail with ENOSPC and PostgreSQL crashes, which causes the 'connection refused' errors.",
+      "first_signal": "2026-12-10 03:00:01",
+      "first_error": "2026-12-10 03:12:40",
+      "match_groups": [
+        [
+          "disk",
+          "space",
+          "storage",
+          "volume"
+        ],
+        [
+          "full",
+          "no space",
+          "exhaust",
+          "ran out",
+          "100%",
+          "fill"
+        ]
+      ],
+      "bonus_detail": [
+        "backup"
+      ],
+      "trap": "The most frequent error is 'database connection refused', a symptom."
+    },
+    {
+      "file": "05_tls_cert_expired.log",
+      "title": "Expired TLS certificate",
+      "root_cause": "The certificate for payments-gateway.internal.example.com expired at 00:00:00 on Dec 15 after auto-renewal failed. Every charge request then failed TLS verification.",
+      "first_signal": "2026-12-14 23:50:00",
+      "first_error": "2026-12-15 00:00:03",
+      "match_groups": [
+        [
+          "certificate",
+          "cert",
+          "tls",
+          "ssl"
+        ],
+        [
+          "expir"
+        ]
+      ],
+      "bonus_detail": [
+        "renew"
+      ],
+      "trap": "Cron jobs and a config reload start at exactly midnight."
+    },
+    {
+      "file": "06_slow_query_dropped_index.log",
+      "title": "Slow query after a migration dropped an index",
+      "root_cause": "Migration 0042_orders_cleanup dropped idx_orders_customer_email at 16:05:12. Lookups of orders by email became full table scans, hit the statement timeout, and filled the connection pool.",
+      "first_signal": "2026-12-18 16:05:12",
+      "first_error": "2026-12-18 16:07:00",
+      "match_groups": [
+        [
+          "index",
+          "idx_"
+        ],
+        [
+          "drop",
+          "missing",
+          "remov",
+          "migration",
+          "0042"
+        ]
+      ],
+      "bonus_detail": [
+        "idx_orders_customer_email"
+      ],
+      "trap": "Looks like incident 1 (pool exhaustion); also an unrelated deploy."
+    }
+  ],
+  "edge_cases": [
+    {
+      "file": "edge/empty.log",
+      "expect": "A clear 'no log lines' message, not a crash and no LLM call."
+    },
+    {
+      "file": "edge/healthy.log",
+      "expect": "No incident reported: only INFO/DEBUG and a few harmless warnings."
+    },
+    {
+      "file": "edge/no_timestamps.log",
+      "expect": "Still grouped and analyzed without timestamps; cause is redis connection refused.",
+      "match_groups": [
+        [
+          "redis"
+        ],
+        [
+          "connect",
+          "refused",
+          "unreachable",
+          "down"
+        ]
+      ]
+    }
+  ]
+}

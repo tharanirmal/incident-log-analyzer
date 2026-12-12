@@ -1,0 +1,7 @@
+# Needs Python 3.10 or newer (the Anthropic SDK requires it).
+anthropic>=2.20,<3          # Claude API client
+google-genai>=3.9,<4        # Gemini API client
+fastapi>=0.168,<1           # web server
+uvicorn[standard]>=0.56,<1  # runs the web server
+python-multipart>=0.0.34    # file uploads
+python-dotenv>=1.2,<2       # reads the local .env settings file

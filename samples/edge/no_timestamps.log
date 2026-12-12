@@ -1,0 +1,14 @@
+Starting worker pool (4 workers)
+Connecting to redis://cache:6379 ...
+ERROR: could not connect to redis: Connection refused (attempt 1 of 5)
+ERROR: could not connect to redis: Connection refused (attempt 2 of 5)
+ERROR: could not connect to redis: Connection refused (attempt 3 of 5)
+ERROR: could not connect to redis: Connection refused (attempt 4 of 5)
+ERROR: could not connect to redis: Connection refused (attempt 5 of 5)
+Traceback (most recent call last):
+  File "/app/worker/main.py", line 12, in <module>
+    queue = connect_queue(settings.REDIS_URL)
+  File "/app/worker/queue.py", line 30, in connect_queue
+    client.ping()
+redis.exceptions.ConnectionError: Error 111 connecting to cache:6379. Connection refused.
+Worker pool exiting with code 1
